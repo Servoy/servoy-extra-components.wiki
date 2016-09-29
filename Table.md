@@ -1,0 +1,3 @@
+Servoy Extra Table is a lightweight readonly table based on Bootstrap table. It can be used both in responsive forms and absolute forms, if used in responsive mode, its responsiveHeight must be specified (which is the fixed heght it will occupy). 
+
+It has typical table features, (fixed) table header ,  formats, styling, paging, column resize, column sort , valuelist support (for translating a real value to a display value). The model and API can be seen in Servoy Developer.
