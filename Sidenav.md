@@ -5,9 +5,9 @@ The user can select or expand one menu item per time; a selected menu item is au
 The sidenav can slide in/out to the left side or to the right side.
 The component is fully stylable with CSS3.
 
-# [Sidenav properties](sidenav-properties)
+### [Sidenav properties](sidenav-properties)
 
-# [Sidenav summaries](sidenav-properties)
+### [Sidenav summaries](sidenav-properties)
 
 # Getting Started
 
