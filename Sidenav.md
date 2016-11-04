@@ -52,3 +52,28 @@ The menu item is a JSON object representing an item in the sidenav. A menu item 
 | Object          | data           | no  | data object can be used to add custom properties to the menuItem, optional. For example you may set the formName to be shown when the menuItem is selected { formName: "aFormName", description: "This menu item will open the given form" }. |
 | Array<MenuItem> | menuItems      | no  | an array of nested menuItems, optional. |
 | Boolean         | isDivider      | no  | if true render a divider into the menu instead of a menuItem, optional. All other properties are ignored. Default false.  |
+
+This is a menu item rendered in the sidenav
+<pre>
+var menuItem = {
+    id: 1,
+    text: "Sample Item #1",
+    styleClass : "sn-large",
+    iconStyleClass:  "glyphicon glyphicon-search",
+    data: { description: "This is sample information that can be added to a menuItem" },
+    menuItems: [{
+  	  id: 5,
+  	  text: "Sub Item #1"
+  	}, {
+  	  id: 6,
+  	  text: "Sub Item #2"}]
+  };
+</pre>
+
+This menu item is instead rendered as a divider
+
+<pre>
+ var menuDivider = {
+    isDivider: true
+  };
+</pre>
