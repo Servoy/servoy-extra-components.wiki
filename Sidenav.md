@@ -5,7 +5,11 @@ The user can select or expand one menu item per time; a selected menu item is au
 The sidenav can slide in/out to the left side or to the right side.
 The component is fully stylable with CSS3.
 
-# Init the Sidenav
+# [Sidenav properties](sidenav-properties)
+
+# [Sidenav summaries](sidenav-properties)
+
+# Getting Started
 
 Use the api **setRootMenuItems** to populate the sidenav with [Menu Items](#menu-item). You can nest Menu Items up to 4 levels depth.
 
