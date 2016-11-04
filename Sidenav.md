@@ -43,7 +43,7 @@ The method setRootMenuItems requires an Array of Menu Item object.
 The menu item is a JSON object representing an item in the sidenav. A menu item may nest other menu items. A menu item may be also used as divider, which is nothing else then a line separating the menu item above and below, in this case all other properties of the menu item are ignored.
 
 | Property        | Type           | Required | Description
-| :--------------- |:--------------| :---:| :--------------|
+| :--------------- |:--------------| :---:| :---------------------------------------------------|
 | String, Number  | id             | yes | uniquely identifies the menuItem in the menu object. |
 | String          | text           | no  | The menu text, optional, default is empty. |
 | String          | styleClass     | no  | add style classes to the menuItem, optional,. Separate multiple value with a SPACE char. example 'nav-large nav-primary'. |
@@ -80,8 +80,8 @@ This menu item is instead rendered as a divider
 
 # Sidenav properties
 
-| Property        | Type           | Default | Description
-| :-------------- |:--------------| :---:| :--------------|
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Boolean         | animate           | true | The menu animates when opened/closed and when items are expanded/collapsed. |
 | Boolean         | enabled           | true  | The menu is disabled, menu items cannot be selected or expanded. If disabled the items cannot be selected/collapsed neither programmatically via API. |
 | String          | iconCollapseStyleClass  | fa fa-cart-down | Font Icon used as icon for the menu item when is expanded. |
