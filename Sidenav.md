@@ -42,13 +42,13 @@ The method setRootMenuItems requires an Array of Menu Item object.
 
 The menu item is a JSON object representing an item in the sidenav. A menu item may nest other menu items. A menu item may be also used as divider, which is nothing else then a line separating the menu item above and below, in this case all other properties of the menu item are ignored.
 
-| Property        | Type           | Required |
-| --------------- |:--------------:| ---:|
-| String, Number  | id             | yes |
-| String          | text           | no  |
-| Boolean         | enabled        | no  |
-| String          | styleClass     | no  |
-| String          | iconStyleClass | no  |
-| Object          | data           | no  |
-| Array<MenuItem> | menuItems      | no  |
-| Boolean         | isDivider      | no  |
+| Property        | Type           | Required | Description
+| :--------------- |:--------------| :---:| :--------------|
+| String, Number  | id             | yes | uniquely identifies the menuItem in the menu object. |
+| String          | text           | no  | The menu text, optional, default is empty. |
+| String          | styleClass     | no  | add style classes to the menuItem, optional,. Separate multiple value with a SPACE char. example 'nav-large nav-primary'. |
+| String          | iconStyleClass | no  | use style classes to display icons as Font Icons, optional. example 'glyphicon glyphicon-search'. |
+| Boolean         | enabled        | no  | menuItem cannot be selected or expanded if disabled, optional. Default true. |
+| Object          | data           | no  | data object can be used to add custom properties to the menuItem, optional. For example you may set the formName to be shown when the menuItem is selected { formName: "aFormName", description: "This menu item will open the given form" }. |
+| Array<MenuItem> | menuItems      | no  | an array of nested menuItems, optional. |
+| Boolean         | isDivider      | no  | if true render a divider into the menu instead of a menuItem, optional. All other properties are ignored. Default false.  |
