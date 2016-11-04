@@ -1,4 +1,4 @@
-Available from v1.0.4
+From servoy-extra-components v1.0.4
 
 Sidenav is a 4-levels depth navigation component. It can be used as side menu having selectable and collapsible menu items.
 The user can select or expand one menu item per time; a selected menu item is automatically expanded. The developer can control the sidenav component programmatically by editing the element's runtime properties and using the element's API.
