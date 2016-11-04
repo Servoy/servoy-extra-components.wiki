@@ -7,7 +7,7 @@ The component is fully stylable with CSS3.
 
 # Init the Sidenav
 
-Use the api **setRootMenuItems** to populate the sidenav with [Menu Items](#Menu-Item). You can nest Menu Items up to 4 levels depth.
+Use the api **setRootMenuItems** to populate the sidenav with [Menu Items](#menu-item). You can nest Menu Items up to 4 levels depth.
 
 <pre>
 var menu = [{
