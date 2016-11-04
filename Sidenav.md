@@ -92,3 +92,11 @@ This menu item is instead rendered as a divider
 | String          | styleClass      |  | menu style Classes. |
 | Boolean         | visible | true  | if the menu is visible or not. |
 
+
+# Sidenav events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onMenuItemCollapsed | menuItem:[MenuItem](#menu-item), event:JSEvent |  | Event executed when the user collapses a Menu Item. |
+| onMenuItemExpanded | menuItem:[MenuItem](#menu-item), event:JSEvent|  | Event executed when a Menu Item is expanded.  |
+| onMenuItemSelected | menuItem:[MenuItem](#menu-item), event:JSEvent | Boolean | Event executed when a Menu Item is selected. The selection will be prevented if the onMenuItemSelected returns false. 
