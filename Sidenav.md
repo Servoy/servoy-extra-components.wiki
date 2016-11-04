@@ -7,7 +7,7 @@ The component is fully stylable with CSS3.
 
 # Init the Sidenav
 
-Use the api **setRootMenuItems** to populate the sidenav with menuItems. You can nest Menu Items up to 4 levels depth.
+Use the api **setRootMenuItems** to populate the sidenav with [Menu Items](#Menu Item). You can nest Menu Items up to 4 levels depth.
 
 <pre>
 var menu = [{
@@ -53,7 +53,7 @@ The menu item is a JSON object representing an item in the sidenav. A menu item 
 | Array<MenuItem> | menuItems      | no  | an array of nested menuItems, optional. |
 | Boolean         | isDivider      | no  | if true render a divider into the menu instead of a menuItem, optional. All other properties are ignored. Default false.  |
 
-This is a menu item rendered in the sidenav
+This is a menu item with 2 sub menu items
 <pre>
 var menuItem = {
     id: 1,
