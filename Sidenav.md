@@ -77,3 +77,18 @@ This menu item is instead rendered as a divider
     isDivider: true
   };
 </pre>
+
+# Sidenav properties
+
+| Property        | Type           | Default | Description
+| :-------------- |:--------------| :---:| :--------------|
+| Boolean         | animate           | true | The menu animates when opened/closed and when items are expanded/collapsed. |
+| Boolean         | enabled           | true  | The menu is disabled, menu items cannot be selected or expanded. If disabled the items cannot be selected/collapsed neither programmatically via API. |
+| String          | iconCollapseStyleClass  | fa fa-cart-down | Font Icon used as icon for the menu item when is expanded. |
+| String          | iconExpandStyleClass    | fa fa-caret-right | Font Icon used as icon for the menu item when is collapsed. |
+| String          | iconOpenStyleClass      | fa fa-bars | Font Icon used as icon for the toggle button to open/close the menu. |
+| Boolean         | open                    | true | If true the menu is open, when changed to false the menu slides away. Open cannot be set to false if the slidePosition is STATIC. |
+| String          | slidePosition | LEFT | defines to which side the menu slides out when closed. Possible values are LEFT, RIGHT and STATIC. A STATIC menu cannot slide away, is always open. |
+| String          | styleClass      |  | menu style Classes. |
+| Boolean         | visible | true  | if the menu is visible or not. |
+
