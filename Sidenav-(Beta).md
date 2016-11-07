@@ -113,9 +113,9 @@ This menu item is instead rendered as a divider
 # Sidenav API
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| addMenuItem | menuItem:[MenuItem](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
-| getMenuItem | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
-| getRootMenuItems|  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
+| [addMenuItem](#addmenuitem) | menuItem:[MenuItem](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
+| [getMenuItem](#getmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
+| [getRootMenuItems](#getrootmenuitems) |  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
 | getSelectedMenuItem | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
 | isMenuItemEnabled | menuItemId:String-Number | Boolean | Returns true if the menuItem and all it's ancestors are enabled. |
 | isMenuItemExpanded | menuItemId:String|Number | Boolean | Returns true if the menuItem is expanded. |
