@@ -157,12 +157,12 @@ Example
   	id: 102,
   	text: "Sub Item #2"}]
   };
-  elements.sideNavigation.addMenuItem(menuItem, 1, 0);</pre>
+  elements.sideNavigation.addMenuItem(menuItem, 1, 0);
+</pre>
 
 ## getMenuItem 
 
 **Params**
-
 
 | Type | Name | Description | Required
 | :----| :-----|:-----------|:------:|
