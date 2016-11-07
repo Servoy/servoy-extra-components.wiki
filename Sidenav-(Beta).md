@@ -1,13 +1,15 @@
 From servoy-extra-components v1.0.4
 
-Sidenav is a 4-levels depth navigation component. It can be used as side menu having selectable and collapsible menu items.
+While the component is in beta cannot be installed via the Servoy Package Manager. To get the component checkout the 'develop' branch from GitHub.
+
+Sidenav is a 4-levels depth navigation component. Is a side menu with selectable and collapsible nested menu items.
 The user can select or expand one menu item per time; a selected menu item is automatically expanded. The developer can control the sidenav component programmatically by editing the element's runtime properties and using the element's API.
 The sidenav can slide in/out to the left side or to the right side.
 The component is fully stylable with CSS3.
 
-### [Sidenav properties](sidenav-properties)
+### [Sidenav properties](#sidenav-properties)
 
-### [Sidenav summaries](sidenav-properties)
+### [Sidenav summaries](#sidenav-properties)
 
 # Getting Started
 
@@ -90,7 +92,8 @@ This menu item is instead rendered as a divider
 | Boolean         | enabled           | true  | The menu is disabled, menu items cannot be selected or expanded. If disabled the items cannot be selected/collapsed neither programmatically via API. |
 | String          | iconCollapseStyleClass  | fa fa-cart-down | Font Icon used as icon for the menu item when is expanded. |
 | String          | iconExpandStyleClass    | fa fa-caret-right | Font Icon used as icon for the menu item when is collapsed. |
-| String          | iconOpenStyleClass      | fa fa-bars | Font Icon used as icon for the toggle button to open/close the menu. |
+| String          | iconOpenStyleClass      | fa fa-bars | Font Icon used as icon for the toggle button to close the side menu. |
+| String          | iconCloseStyleClass     | fa fa-bars | Font Icon used as icon for the toggle button to open the side menu. |
 | Boolean         | open                    | true | If true the menu is open, when changed to false the menu slides away. Open cannot be set to false if the slidePosition is STATIC. |
 | String          | slidePosition | LEFT | defines to which side the menu slides out when closed. Possible values are LEFT, RIGHT and STATIC. A STATIC menu cannot slide away, is always open. |
 | String          | styleClass      |  | menu style Classes. |
@@ -104,3 +107,21 @@ This menu item is instead rendered as a divider
 | onMenuItemCollapsed | menuItem:[MenuItem](#menu-item), event:JSEvent |  | Event executed when the user collapses a Menu Item. |
 | onMenuItemExpanded | menuItem:[MenuItem](#menu-item), event:JSEvent|  | Event executed when a Menu Item is expanded.  |
 | onMenuItemSelected | menuItem:[MenuItem](#menu-item), event:JSEvent | Boolean | Event executed when a Menu Item is selected. The selection will be prevented if the onMenuItemSelected returns false. 
+
+# Sidenav API
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| getRootMenuItems| | Array<[MenuItem](#menu-item)> |  |
+| setRootMenuItems | Array<[MenuItem](#menu-item)> |  |  |
+| removeMenuItem | menuItemId:String|Number | |  |
+| removeAllMenuItemsAtDepth | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
+| setSubMenuItems | Array<[MenuItem](#menu-item)> |  |  |
+| setMenuItemEnabled | menuItemId:String|Number |  |  |
+| setSelectedMenuItem | menuItemId:String|Number |  |  |
+| getMenuItem | menuItemId:String|Number |  |  |
+| isMenuItemEnabled | menuItemId:String|Number |  |  |
+| setMenuItemExpanded | menuItemId:String|Number |  |  |
+| getSelectedMenuItem | level:Number |  |  |
+| addMenuItem | [MenuItem](#menu-item), menuItemId:String|Number, index:Number |  |  |
+| removeSubMenuItems | menuItemId:String|Number |  |  |
+| isMenuItemExpanded | menuItemId:String|Number |  |  |
