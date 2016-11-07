@@ -163,7 +163,7 @@ Example
 
 **Params**
 
-| Type | Name | Description | Required
+| Type | Name | Description | Required |
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | String-Number | menuItemId | add the item as subMenuItem of the menuItemId, optional. Default add the menuItem as root | yes |
 
@@ -183,7 +183,7 @@ Returns the root menu items.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | Number | level |  if level is provided search for the selected menu item at level. | no |
 
@@ -195,7 +195,7 @@ Returns the selected menu item.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId |  the id of the menu item. | yes |
 
@@ -210,7 +210,7 @@ NOTE: The method returns false if any ancestor of the menuItem is not enabled; i
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId |  the id of the menu item. | yes |
 
@@ -222,7 +222,7 @@ Returns true if the menuItem is expanded.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | the id of the menu item. | yes |
 | Array<[MenuItem](#menu-item)> | menuItems | is an array of MenuItem objects. Each MenuItem object should set the required properties 'id', which uniquely identifies the menuItem object in menu, and 'text' property. The MenuItem may contain the optional properties 'styleClass', 'iconStyleClass', 'data', 'enabled', 'menuItems', 'isDivider'. | yes |
@@ -256,7 +256,7 @@ Example
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | the id of the menu item. | yes |
 | Boolean | enabled | true to enable the menu item, false to disable it | yes |
@@ -270,7 +270,7 @@ Return false if menuItemId cannot be found.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | the id of the menu item. | yes |
 | Boolean | expanded | force the menuItem to expand if true, is collapsed otherwise | yes |
@@ -284,7 +284,7 @@ Return false if menuItemId cannot be found or is disabled.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | Array<[MenuItem](#menu-item)> | menuItems | is an array of MenuItem objects. Each MenuItem object should set the required properties 'id', which uniquely identifies the menuItem object in menu, and 'text' property. The MenuItem may contain the optional properties 'styleClass', 'iconStyleClass', 'data', 'enabled', 'menuItems', 'isDivider'. | yes |
 
@@ -324,7 +324,7 @@ var menu = [{
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | the id of the menu item. | yes |
 | Boolean | mustExecuteOnMenuItemSelect| force the onMenuItemSelect to be executed. Default false. | no |
@@ -342,7 +342,7 @@ Return false if menuItemId cannot be found or is disabled.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | Number | depth | 1-based. The menu depth to be cleared ot it's menuItems | yes |
 
@@ -354,7 +354,7 @@ Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | The id of the menu item. | yes |
 
@@ -367,7 +367,7 @@ Return false if menuItemId cannot be found.
 
 **Params**
 
-| Type   | Name  | Description           | Required
+| Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------:| :----------|
 | String-Number | menuItemId | The id of the menu item. | yes |
 
