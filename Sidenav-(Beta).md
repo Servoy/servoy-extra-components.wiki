@@ -133,7 +133,7 @@ This menu item is instead rendered as a divider
 
 **Params**
 
-| Type | Name | Description | Required
+| Type | Name | Description | Required 
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [MenuItem](#menu-item) | menuItem | the menu item object to be added. | yes |
 | String-Number | menuItemId | add the item as subMenuItem of the menuItemId, optional. Default add the menuItem as root | No |
@@ -163,7 +163,7 @@ Example
 
 **Params**
 
-| Type | Name | Description | Required 
+| Type | Name | Description | Required
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | String-Number | menuItemId | add the item as subMenuItem of the menuItemId, optional. Default add the menuItem as root | yes |
 
