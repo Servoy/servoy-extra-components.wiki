@@ -90,19 +90,21 @@ This menu item is instead rendered as a divider
 
 There are several CSS class selectors you can use for fine-grained stylying of the sidenav component.
 
-	.svy-sidenav
-	.svy-sidenav-menu               the root menu
-		.svy-sidenav-dropdown   the 
-		.svy-sidenav-item
-		.svy-sidenav-divider
-	.svy-sidenav-menu2              the second level menu
-	.svy-sidenav-menu3              the third level menu
-	.svy-sidenav-menu4              the fourth level menu
+| class selector | summary 
+| :--------------| :------------------------ |
+| .svy-sidenav                    style the whole sidenav component
+| .svy-sidenav-menu               style the root menu
+| .svy-sidenav-menu2              style the second level menu
+| .svy-sidenav-menu3              style the third level menu
+| .svy-sidenav-menu4              style the fourth level menu
+| .svy-sidenav-dropdown           style the dropdown list in each menu level 
+| .svy-sidenav-item               style the menu item in dropdown list
+| .svy-sidenav-divider            style the divider
 
-	.svy-slide-out			the nav menu when is closed
-	.svy-navitem-selected 		the selected menu item
-	.svy-sidenav-collapsed 		the menu item expanded
-	.svy-sidenav-disabled		the menu item disabled
+| .svy-navitem-selected 		style the selected menu item
+| .svy-sidenav-collapsed 		style the menu item expanded
+	.svy-sidenav-disabled		style the menu item disabled
+	.svy-slide-out			stlye the nav menu when is closed
 
 # Sidenav properties
 
