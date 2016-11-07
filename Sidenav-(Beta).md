@@ -163,9 +163,10 @@ Example
 
 **Params**
 
+
 | Type | Name | Description | Required
-| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| String-Number | menuItemId | add the item as subMenuItem of the menuItemId, optional. Default add the menuItem as root | yes |
+| :----| :-----|:-----------|:------:|
+| String-Number | menuItemId | add the item as subMenuItem of the menuItemId, optional. Default add the menuItem as root. | yes |
 
 **Returns** [MenuItem](#menu-item)
 
