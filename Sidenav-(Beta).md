@@ -86,6 +86,24 @@ This menu item is instead rendered as a divider
   };
 </pre>
 
+# Styling the Sidenav
+
+There are several CSS class selectors you can use for fine-grained stylying of the sidenav component.
+
+	.svy-sidenav
+	.svy-sidenav-menu               the root menu
+		.svy-sidenav-dropdown   the 
+		.svy-sidenav-item
+		.svy-sidenav-divider
+	.svy-sidenav-menu2              the second level menu
+	.svy-sidenav-menu3              the third level menu
+	.svy-sidenav-menu4              the fourth level menu
+
+	.svy-slide-out			the nav menu when is closed
+	.svy-navitem-selected 		the selected menu item
+	.svy-sidenav-collapsed 		the menu item expanded
+	.svy-sidenav-disabled		the menu item disabled
+
 # Sidenav properties
 
 | Property   | Type          | Default       | Description
