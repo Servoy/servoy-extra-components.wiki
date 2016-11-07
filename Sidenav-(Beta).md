@@ -11,6 +11,8 @@ The component is fully stylable with CSS3.
 
 ### [Sidenav summaries](#sidenav-properties)
 
+### [Sidenav API](#sidenav-api)
+
 # Getting Started
 
 Use the api **setRootMenuItems** to populate the sidenav with [Menu Items](#menu-item). You can nest Menu Items up to 4 levels depth.
@@ -111,17 +113,20 @@ This menu item is instead rendered as a divider
 # Sidenav API
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| getRootMenuItems| | Array<[MenuItem](#menu-item)> |  |
+| addMenuItem | [MenuItem](#menu-item), menuItemId:String|Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
+| getMenuItem | menuItemId:String|Number | [MenuItem](#menu-item) | Returns the menu item object. |
+| getRootMenuItems|  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
+| getSelectedMenuItem | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
+| isMenuItemEnabled | menuItemId:String|Number | Boolean | Returns true if the menuItem and all it's ancestors are enabled. |
+| isMenuItemExpanded | menuItemId:String|Number | Boolean | Returns true if the menuItem is expanded. |
+| setSubMenuItems | Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id 'menuItemId'. |
+| setMenuItemEnabled | menuItemId:String|Number, enabled:Boolean | Boolean | Enable or disable the menu item. |
+| setMenuItemExpanded | menuItemId:String|Number, expanded:Boolean, [mustExecuteOnMenuItemExpand:Boolean] | Boolean | Force the menuItem to be expanded or collapsed. |
 | setRootMenuItems | Array<[MenuItem](#menu-item)> |  |  |
-| removeMenuItem | menuItemId:String|Number | |  |
+| setSelectedMenuItem | menuItemId:String, [mustExecuteOnMenuItemSelect:Boolean], [mustExecuteOnMenuItemExpand:Boolean], [level:Number] | Boolean | Select the menu item with the given id. |
 | removeAllMenuItemsAtDepth | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
-| setSubMenuItems | Array<[MenuItem](#menu-item)> |  |  |
-| setMenuItemEnabled | menuItemId:String|Number |  |  |
-| setSelectedMenuItem | menuItemId:String|Number |  |  |
-| getMenuItem | menuItemId:String|Number |  |  |
-| isMenuItemEnabled | menuItemId:String|Number |  |  |
-| setMenuItemExpanded | menuItemId:String|Number |  |  |
-| getSelectedMenuItem | level:Number |  |  |
-| addMenuItem | [MenuItem](#menu-item), menuItemId:String|Number, index:Number |  |  |
+| removeMenuItem | menuItemId:String|Number |  |  |
 | removeSubMenuItems | menuItemId:String|Number |  |  |
-| isMenuItemExpanded | menuItemId:String|Number |  |  |
+
+
+
