@@ -234,7 +234,8 @@ Set the menuItems as sub menu items of the menu item with id 'menuItemId'
 Return false if menuItemId cannot be found.
 
 Example
-<pre>var menuItems = [{
+<pre>
+var menuItems = [{
   id: 10,
   text: "Sample Item #1",
   styleClass : "sn-large",
@@ -251,7 +252,8 @@ Example
   },{
   isDivider: true
   }];
-  elements.sideNavigation.setSubMenuItems(menuItems);</pre>
+  elements.sideNavigation.setSubMenuItems(menuItems);
+</pre>
 
 ## setMenuItemEnabled 
 
