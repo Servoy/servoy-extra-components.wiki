@@ -92,19 +92,18 @@ There are several CSS class selectors you can use for fine-grained stylying of t
 
 | class selector | summary 
 | :--------------| :------------------------ |
-| .svy-sidenav                    style the whole sidenav component
-| .svy-sidenav-menu               style the root menu
-| .svy-sidenav-menu2              style the second level menu
-| .svy-sidenav-menu3              style the third level menu
-| .svy-sidenav-menu4              style the fourth level menu
-| .svy-sidenav-dropdown           style the dropdown list in each menu level 
-| .svy-sidenav-item               style the menu item in dropdown list
-| .svy-sidenav-divider            style the divider
-
-| .svy-navitem-selected 		style the selected menu item
-| .svy-sidenav-collapsed 		style the menu item expanded
-	.svy-sidenav-disabled		style the menu item disabled
-	.svy-slide-out			stlye the nav menu when is closed
+| .svy-sidenav                  | style the whole sidenav component |
+| .svy-sidenav-menu             | style the root menu |
+| .svy-sidenav-menu2            | style the second level menu |
+| .svy-sidenav-menu3            | style the third level menu |
+| .svy-sidenav-menu4            | style the fourth level menu |
+| .svy-sidenav-dropdown         | style the dropdown list in each menu level |
+| .svy-sidenav-item             | style the menu item in dropdown list |
+| .svy-sidenav-divider          | style the divider |
+| .svy-navitem-selected 	| style the selected menu item |
+| .svy-sidenav-collapsed 	| style the menu item expanded |
+| .svy-sidenav-disabled   |style the menu item disabled |
+| .svy-slide-out		| stlye the nav menu when is closed |
 
 # Sidenav properties
 
