@@ -269,7 +269,7 @@ Returns true if the menuItem is expanded.
 **Params**
 
 | Type   | Name  | Description           | Required 
-| :----- |:------| :--------------------:| :----------|
+| :----- |:------| :--------------------| :----------|
 | String-Number | menuItemId | the id of the menu item. | Required |
 | Array<[MenuItem](#menu-item)> | menuItems | is an array of MenuItem objects. Each MenuItem object should set the required properties 'id', which uniquely identifies the menuItem object in menu, and 'text' property. The MenuItem may contain the optional properties 'styleClass', 'iconStyleClass', 'data', 'enabled', 'menuItems', 'isDivider'. | Required |
 
@@ -305,9 +305,9 @@ var menuItems = [{
 **Params**
 
 | Type   | Name  | Description           | Required 
-| :----- |:------| :--------------------:| :----------|
-| String-Number | menuItemId | the id of the menu item. | yes |
-| Boolean | enabled | true to enable the menu item, false to disable it | yes |
+| :----- |:------| :--------------------| :----------|
+| String-Number | menuItemId | the id of the menu item. | Required |
+| Boolean | enabled | true to enable the menu item, false to disable it | Required |
 
 **Returns** Boolean
 
