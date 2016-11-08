@@ -165,6 +165,7 @@ Examples
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [addMenuItem](#addmenuitem) | menuItem:[MenuItem](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
 | [getMenuItem](#getmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
+| [getParentMenuItem](#getparentmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the parent of the menu item object with id menuItemId. |
 | [getRootMenuItems](#getrootmenuitems) |  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
 | [getSelectedMenuItem](#getselectedmenuitem) | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
 | [getSubMenuItems](#getsubmenuitems) | menuItemId:String-Number | menuItems:Array<[MenuItem](#menu-item)> | Get the menuItems of the menu item with id 'menuItemId'. |
@@ -221,6 +222,19 @@ Example
 **Returns** [MenuItem](#menu-item)
 
 Returns the menu item object. 
+
+## getParentMenuItem 
+
+**Params**
+
+| Type | Name | Description | Required
+| :----| :-----|:-----------|:------|
+| String-Number | menuItemId | the menu item id. | Required |
+
+**Returns** [MenuItem](#menu-item)
+
+Returns the parent menu item object of the menu item with id menuItemId.
+Nothing is returned if the menu item is in the root menu. 
 
 ## getRootMenuItems
 
