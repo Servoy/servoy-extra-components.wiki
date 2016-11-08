@@ -164,6 +164,7 @@ Examples
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | [addMenuItem](#addmenuitem) | menuItem:[MenuItem](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
+| [clearMenuItems](#clearmenuitems) | [depth:Number] |  | Remove all the menu items. If depth is specified removes all the menu items at depth. |
 | [getMenuItem](#getmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
 | [getParentMenuItem](#getparentmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the parent of the menu item object with id menuItemId. |
 | [getRootMenuItems](#getrootmenuitems) |  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
@@ -176,7 +177,6 @@ Examples
 | [setRootMenuItems](#setrootmenuitems) | Array<[MenuItem](#menu-item)> |  |  |
 | [setSelectedMenuItem](#setselectedmenuitem) | menuItemId:String, [mustExecuteOnMenuItemSelect:Boolean], [mustExecuteOnMenuItemExpand:Boolean], [level:Number] | Boolean | Select the menu item with the given id. |
 | [setSubMenuItems](#setsubmenuitems) | menuItemId:String-Number, menuItems:Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id menuItemId. |
-| [removeAllMenuItemsAtDepth](#removeallmenuitemsatdepth) | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
 | [removeMenuItem](removemenuitem) | menuItemId:String-Number | Boolean | Remove the menu item and all it's subMenuItems from the tree. |
 | [removeSubMenuItems](removesubmenuitems) | menuItemId:String-Number | Boolean | Remove all the sub menu items of the menu item with id 'menuItemId'. |
 
@@ -209,6 +209,28 @@ Example
   	text: "Sub Item #2"}]
   };
   elements.sideNavigation.addMenuItem(menuItem, 1, 0);
+</pre>
+
+## clearMenuItems 
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | depth | 1-based. The depth to be cleared of all it's menuItems | Optional, Default 1|
+
+**Returns** void
+
+Remove all the menu items. If depth is specified removes all the menu items at depth.
+If depth is equal to 1 all roots will be removed. Default depth is 1.
+
+Example
+<pre>
+ // clear the whole menu removing all nodes. 
+ elements.sidenav.clearMenuItems();
+  
+ // clear menu at depth 2 removes the sub menu items of each root menu.
+ elements.sidenav.clearMenuItems(2);
 </pre>
 
 ## getMenuItem 
@@ -416,18 +438,6 @@ var menuItems = [{
   }];
   elements.sideNavigation.setSubMenuItems(menuItems);
 </pre>
-
-## removeAllMenuItemsAtDepth 
-
-**Params**
-
-| Type   | Name  | Description           | Required |
-| :----- |:------| :--------------------| :---------- |
-| Number | depth | 1-based. The menu depth to be cleared ot it's menuItems | Required |
-
-**Returns** Boolean
-
-Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed.
 
 ## removeMenuItem 
 
