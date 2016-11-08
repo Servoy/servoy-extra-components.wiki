@@ -7,11 +7,15 @@ The user can select or expand one menu item per time; a selected menu item is au
 The sidenav can slide in/out to the left side or to the right side.
 The component is fully stylable with CSS3.
 
-### [Sidenav properties](#sidenav-properties)
+![Sidenav Component](http://content.screencast.com/users/paronne/folders/Jing/media/e81454f1-3356-42ea-b76a-3d18f295ca42/sidenav.png)
 
-### [Sidenav summaries](#sidenav-properties)
-
-### [Sidenav API](#sidenav-api)
+Table of contents
+- [Getting Started](#getting-started)
+- [Menu Item](#menu-item)
+- [Styling Sidenav](#Styling-Sidenav)
+- [Sidenav properties](#sidenav-properties)
+- [Sidenav summaries](#sidenav-properties)
+- [Sidenav API](#sidenav-api)
 
 # Getting Started
 
@@ -86,7 +90,7 @@ This menu item is instead rendered as a divider
   };
 </pre>
 
-# Styling the Sidenav
+# Styling Sidenav
 
 There are several CSS class selectors you can use for fine-grained styling of the sidenav component.
 
