@@ -88,22 +88,49 @@ This menu item is instead rendered as a divider
 
 # Styling the Sidenav
 
-There are several CSS class selectors you can use for fine-grained stylying of the sidenav component.
+There are several CSS class selectors you can use for fine-grained styling of the sidenav component.
 
-| class selector | summary 
+| element selector | summary 
 | :--------------| :------------------------ |
 | .svy-sidenav                  | style the whole sidenav component |
-| .svy-sidenav-menu             | style the root menu |
-| .svy-sidenav-menu2            | style the second level menu |
-| .svy-sidenav-menu3            | style the third level menu |
-| .svy-sidenav-menu4            | style the fourth level menu |
+| .svy-sidenav-menu             | style the menu and all it's content |
 | .svy-sidenav-dropdown         | style the dropdown list in each menu level |
 | .svy-sidenav-item             | style the menu item in dropdown list |
 | .svy-sidenav-divider          | style the divider |
 | .svy-navitem-selected 	| style the selected menu item |
 | .svy-sidenav-collapsed 	| style the menu item expanded |
-| .svy-sidenav-disabled   |style the menu item disabled |
+| .svy-sidenav-disabled         | style the menu item disabled |
 | .svy-slide-out		| stlye the nav menu when is closed |
+
+To style a specif element on a specific level combine the element element selector above with the level selector below
+
+| level selector | summary 
+| :--------------| :------------------------ |
+| .sn-level-1         | the elements in root level |
+| .sn-level-2         | the elements in the second level |
+| .sn-level-3         | the elements in the third level |
+| .sn-level-4         | the elements in the fourth level |
+
+Examples
+<pre>
+/* Style all the menu items */
+.svy-sidenav-item {
+    font-size: 12px;
+    color : #444;
+    padding: 8px 15px;
+}
+
+/*Style the menu item in the first level only */
+.svy-sidenav-item.sn-level-1 {
+    font-size: 18px;
+    color: #000;
+}
+
+/* Show a border the the selected item in the first level only */
+.svy-navitem-selected.sn-level-1 {
+    border-left: 3px solid;
+}
+</pre>
 
 # Sidenav properties
 
@@ -135,18 +162,17 @@ There are several CSS class selectors you can use for fine-grained stylying of t
 | [addMenuItem](#addmenuitem) | menuItem:[MenuItem](#menu-item), menuItemId:String-Number, index:Number | Boolean | Add a menu item. The menu is added as sub Menu Item if a menuItemId is provided, otherwise is added in root. |
 | [getMenuItem](#getmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
 | [getRootMenuItems](#getrootmenuitems) |  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
-| getSelectedMenuItem | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
-| isMenuItemEnabled | menuItemId:String-Number | Boolean | Returns true if the menuItem and all it's ancestors are enabled. |
-| isMenuItemExpanded | menuItemId:String|Number | Boolean | Returns true if the menuItem is expanded. |
-| setSubMenuItems | menuItemId:String-Number, menuItems:Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id 'menuItemId'. |
-| setMenuItemEnabled | menuItemId:String-Number, enabled:Boolean | Boolean | Enable or disable the menu item. |
-| setMenuItemExpanded | menuItemId:String-Number, expanded:Boolean, [mustExecuteOnMenuItemExpand:Boolean] | Boolean | Force the menuItem to be expanded or collapsed. |
-| setRootMenuItems | Array<[MenuItem](#menu-item)> |  |  |
-| setSelectedMenuItem | menuItemId:String, [mustExecuteOnMenuItemSelect:Boolean], [mustExecuteOnMenuItemExpand:Boolean], [level:Number] | Boolean | Select the menu item with the given id. |
-| removeAllMenuItemsAtDepth | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
-| removeMenuItem | menuItemId:String-Number | Boolean | Remove the menu item and all it's subMenuItems from the tree. |
-| removeSubMenuItems | menuItemId:String-Number | Boolean | Remove all the sub menu items of the menu item with id 'menuItemId'. |
-
+| [getSelectedMenuItem](#getselectedmenuitem) | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
+| [isMenuItemEnabled](#ismenuitemenabled) | menuItemId:String-Number | Boolean | Returns true if the menuItem and all it's ancestors are enabled. |
+| [isMenuItemExpanded](#ismenuitemexpaned) | menuItemId:String|Number | Boolean | Returns true if the menuItem is expanded. |
+| [setSubMenuItems](#setsubmenuitems) | menuItemId:String-Number, menuItems:Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id 'menuItemId'. |
+| [setMenuItemEnabled](#setmenuitemenabled) | menuItemId:String-Number, enabled:Boolean | Boolean | Enable or disable the menu item. |
+| [setMenuItemExpanded](#setmenuitemexpanded) | menuItemId:String-Number, expanded:Boolean, [mustExecuteOnMenuItemExpand:Boolean] | Boolean | Force the menuItem to be expanded or collapsed. |
+| [setRootMenuItems](#setrootmenuitems) | Array<[MenuItem](#menu-item)> |  |  |
+| [setSelectedMenuItem](#setselectedmenuitem) | menuItemId:String, [mustExecuteOnMenuItemSelect:Boolean], [mustExecuteOnMenuItemExpand:Boolean], [level:Number] | Boolean | Select the menu item with the given id. |
+| [removeAllMenuItemsAtDepth](#removeallmenuitemsatdepth) | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
+| [removeMenuItem](removemenuitem) | menuItemId:String-Number | Boolean | Remove the menu item and all it's subMenuItems from the tree. |
+| [removeSubMenuItems](removesubmenuitems) | menuItemId:String-Number | Boolean | Remove all the sub menu items of the menu item with id 'menuItemId'. |
 
 ## addMenuItem 
 
