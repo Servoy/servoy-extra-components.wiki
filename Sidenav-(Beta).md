@@ -12,9 +12,9 @@ The component is fully stylable with CSS3.
 Table of contents
 - [Getting Started](#getting-started)
 - [Menu Item](#menu-item)
-- [Styling Sidenav](#Styling-Sidenav)
-- [Sidenav properties](#sidenav-properties)
-- [Sidenav summaries](#sidenav-properties)
+- [Styling Sidenav](#styling-sidenav)
+- [Sidenav Properties](#sidenav-properties)
+- [Sidenav Events](#sidenav-events)
 - [Sidenav API](#sidenav-api)
 
 # Getting Started
@@ -136,7 +136,7 @@ Examples
 }
 </pre>
 
-# Sidenav properties
+# Sidenav Properties
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
@@ -152,7 +152,7 @@ Examples
 | Boolean         | visible | true  | if the menu is visible or not. |
 
 
-# Sidenav events
+# Sidenav Events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
