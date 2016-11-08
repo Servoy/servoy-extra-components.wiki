@@ -167,13 +167,14 @@ Examples
 | [getMenuItem](#getmenuitem) | menuItemId:String-Number | [MenuItem](#menu-item) | Returns the menu item object. |
 | [getRootMenuItems](#getrootmenuitems) |  | Array<[MenuItem](#menu-item)> | Returns the root menu items. |
 | [getSelectedMenuItem](#getselectedmenuitem) | [level:Number] | [MenuItem](#menu-item) | Returns the selected menu item. |
+| [getSubMenuItems](#getsubmenuitems) | menuItemId:String-Number | menuItems:Array<[MenuItem](#menu-item)> | Get the menuItems of the menu item with id 'menuItemId'. |
 | [isMenuItemEnabled](#ismenuitemenabled) | menuItemId:String-Number | Boolean | Returns true if the menuItem and all it's ancestors are enabled. |
 | [isMenuItemExpanded](#ismenuitemexpaned) | menuItemId:String|Number | Boolean | Returns true if the menuItem is expanded. |
-| [setSubMenuItems](#setsubmenuitems) | menuItemId:String-Number, menuItems:Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id 'menuItemId'. |
 | [setMenuItemEnabled](#setmenuitemenabled) | menuItemId:String-Number, enabled:Boolean | Boolean | Enable or disable the menu item. |
 | [setMenuItemExpanded](#setmenuitemexpanded) | menuItemId:String-Number, expanded:Boolean, [mustExecuteOnMenuItemExpand:Boolean] | Boolean | Force the menuItem to be expanded or collapsed. |
 | [setRootMenuItems](#setrootmenuitems) | Array<[MenuItem](#menu-item)> |  |  |
 | [setSelectedMenuItem](#setselectedmenuitem) | menuItemId:String, [mustExecuteOnMenuItemSelect:Boolean], [mustExecuteOnMenuItemExpand:Boolean], [level:Number] | Boolean | Select the menu item with the given id. |
+| [setSubMenuItems](#setsubmenuitems) | menuItemId:String-Number, menuItems:Array<[MenuItem](#menu-item)> | Boolean | Set the menuItems as sub menu items of the menu item with id menuItemId. |
 | [removeAllMenuItemsAtDepth](#removeallmenuitemsatdepth) | depth:Number |  | Clears all sub-nodes at level. If depth is equal to 1 all roots will be removed. |
 | [removeMenuItem](removemenuitem) | menuItemId:String-Number | Boolean | Remove the menu item and all it's subMenuItems from the tree. |
 | [removeSubMenuItems](removesubmenuitems) | menuItemId:String-Number | Boolean | Remove all the sub menu items of the menu item with id 'menuItemId'. |
@@ -241,6 +242,18 @@ Returns the root menu items.
 
 Returns the selected menu item.
 
+## getSubMenuItems 
+
+**Params**
+
+| Type   | Name  | Description           | Required 
+| :----- |:------| :--------------------| :----------|
+| String-Number | menuItemId | the id of the menu item. | Required |
+
+**Returns** Array<[MenuItem](#menu-item)>
+
+Get the menuItems of the menu item with id 'menuItemId'.
+
 ## isMenuItemEnabled 
 
 **Params**
@@ -267,42 +280,6 @@ NOTE: The method returns false if any ancestor of the menuItem is not enabled; i
 **Returns** Boolean
 
 Returns true if the menuItem is expanded.
-
-## setSubMenuItems 
-
-**Params**
-
-| Type   | Name  | Description           | Required 
-| :----- |:------| :--------------------| :----------|
-| String-Number | menuItemId | the id of the menu item. | Required |
-| Array<[MenuItem](#menu-item)> | menuItems | is an array of MenuItem objects. Each MenuItem object should set the required properties 'id', which uniquely identifies the menuItem object in menu, and 'text' property. The MenuItem may contain the optional properties 'styleClass', 'iconStyleClass', 'data', 'enabled', 'menuItems', 'isDivider'. | Required |
-
-**Returns** Boolean
-
-Set the menuItems as sub menu items of the menu item with id 'menuItemId'
-Return false if menuItemId cannot be found.
-
-Example
-<pre>
-var menuItems = [{
-  id: 10,
-  text: "Sample Item #1",
-  styleClass : "sn-large",
-  iconStyleClass:  "glyphicon glyphicon-search",
-  data: { description: "This is sample information that can be added to a menuItem" },
-  menuItems: [{
-  	id: 12,
-  	text: "Sub Item #1"
-  	}
-  }]
-  }, {
-  id: 11,
-  text: "Sample Item #2"
-  },{
-  isDivider: true
-  }];
-  elements.sideNavigation.setSubMenuItems(menuItems);
-</pre>
 
 ## setMenuItemEnabled 
 
@@ -389,6 +366,42 @@ Select the menu item with the given id.
 If level is provided search is optimized since it will search only within the descendant of the selected menuItem at level. 
 For example if a root menuItem is selected and level is equal 2 search only in the subMenuItems of the selected root.
 Return false if menuItemId cannot be found or is disabled.
+
+## setSubMenuItems 
+
+**Params**
+
+| Type   | Name  | Description           | Required 
+| :----- |:------| :--------------------| :----------|
+| String-Number | menuItemId | the id of the menu item. | Required |
+| Array<[MenuItem](#menu-item)> | menuItems | is an array of MenuItem objects. Each MenuItem object should set the required properties 'id', which uniquely identifies the menuItem object in menu, and 'text' property. The MenuItem may contain the optional properties 'styleClass', 'iconStyleClass', 'data', 'enabled', 'menuItems', 'isDivider'. | Required |
+
+**Returns** Boolean
+
+Set the menuItems as sub menu items of the menu item with id 'menuItemId'
+Return false if menuItemId cannot be found.
+
+Example
+<pre>
+var menuItems = [{
+  id: 10,
+  text: "Sample Item #1",
+  styleClass : "sn-large",
+  iconStyleClass:  "glyphicon glyphicon-search",
+  data: { description: "This is sample information that can be added to a menuItem" },
+  menuItems: [{
+  	id: 12,
+  	text: "Sub Item #1"
+  	}
+  }]
+  }, {
+  id: 11,
+  text: "Sample Item #2"
+  },{
+  isDivider: true
+  }];
+  elements.sideNavigation.setSubMenuItems(menuItems);
+</pre>
 
 ## removeAllMenuItemsAtDepth 
 
