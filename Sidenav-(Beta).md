@@ -100,7 +100,7 @@ var menuItem = elements.sidenav.getMenuItem(1);
 menuItem.text = "Update the text of the menuItem";
 menuItem.styleClass = "nav-large nav-bold";
 menuItem.data = { "lastUpdate" : new Date(); }
-<pre>
+</pre>
 
 Updating an old reference of the menuItem which has not been retrieved via API it won't be possible.
 
