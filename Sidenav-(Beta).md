@@ -1,4 +1,4 @@
-From servoy-extra-components v1.0.4
+Available from the next release of servoy-extra-components.
 
 While the component is in beta cannot be installed via the Servoy Package Manager. To get the component checkout the 'develop' branch from GitHub.
 
