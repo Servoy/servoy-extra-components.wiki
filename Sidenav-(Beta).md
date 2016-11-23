@@ -130,6 +130,7 @@ There are several CSS class selectors you can use for fine-grained styling of th
 | .svy-sidenav-menu             | style the menu and all it's content |
 | .svy-sidenav-dropdown         | style the dropdown list in each menu level |
 | .svy-sidenav-item             | style the menu item in dropdown list |
+| .svy-sidenav-collapse-icon	| stlye the collapse/expand icon |
 | .svy-sidenav-divider          | style the divider |
 | .svy-navitem-selected 	| style the selected menu item |
 | .svy-sidenav-collapsed 	| style the menu item expanded |
