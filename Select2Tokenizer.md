@@ -1,6 +1,4 @@
-Available from the next release of servoy-extra-components.
-
-While the component is in beta cannot be installed via the Servoy Package Manager. To get the component checkout the 'develop' branch from GitHub.
+Since V1.1.0
 
 Select2Tokenizer is a component which allow the user to select multiple values as 'tokens' from a search field. The component is implemented on top of the [Select2](https://select2.github.io/examples.html#tokenizer) library.
 
