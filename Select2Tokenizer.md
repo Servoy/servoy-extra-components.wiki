@@ -38,6 +38,7 @@ To use the size classes just add one of them into the component's styleClass pro
 | Boolean         | allowNewEntries           | false | Allow the user to enter new entries not available in valuelist |
 | Boolean         | closeOnSelect           | true  | Allow the user to select multiple options before closing the dropdown when set to false. |
 | Boolean         | selectOnClose           | false  | Select the highlighted option when closing the dropdown. |
+| Boolean         | openOnUnselect           | true | Open the dropdown menu when the user removes a tag. |
 | String          | dataProvider            |  | The dataprovider of the component. Show the dataprovider value as selected tokens. Multiple choices in dataProvider are separated by a new line character '\n'. |
 | Boolean         | enabled                 | true | The enable state of the component, default true.  |
 | String          | noMatchesFoundText      | No matches found | The message shown when no matches are found. |
