@@ -29,7 +29,7 @@ To use the size classes just add one of them into the component's styleClass pro
 | select2-xs      | 20px | 12px |
 | select2-sm      | 32px | 14px |
 | select2-md      | 36px | 16px |
-| select2-md      | 44px | 18px |
+| select2-lg      | 44px | 18px |
 
 # Select2Tokenizer Properties
 
