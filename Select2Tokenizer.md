@@ -17,6 +17,19 @@ The component has it's own CSS selector to be used for the restyle of the compon
 | element selector | summary 
 | :--------------| :------------------------ |
 | .svy-select2-autotokenizer      | style the select2tokenizer |
+| .svy-select2-autotokenizer-container      | style the select2tokenizer tags container |
+| .svy-select2-autotokenizer-dropdown      | style the select2tokenizer dropdown |
+
+### Sizing
+To adjust the Select2Tokenizer size, apart from stylying the component with your own CSS, you can use one the control size classes; the Select2Tokenizer offers 4 control size classes. Please note that each size class requires a certain height of the component for nice stylying and to avoid vertical scrollbars.
+To use the size classes just add one of them into the component's styleClass property. Default size class is select2-sm.
+
+| size class | min-height | font-size 
+| :--------------| :------------------------: | :------------------------: |
+| select2-xs      | 20px | 12px |
+| select2-sm      | 32px | 14px |
+| select2-md      | 36px | 16px |
+| select2-md      | 44px | 18px |
 
 # Select2Tokenizer Properties
 
