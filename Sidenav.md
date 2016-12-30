@@ -189,7 +189,9 @@ Examples
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onMenuItemCollapsed | menuItemId:String-Number, event:JSEvent |  | Event executed when the user collapses a Menu Item. |
 | onMenuItemExpanded | menuItemId:String-Number, event:JSEvent|  | Event executed when a Menu Item is expanded.  |
-| onMenuItemSelected | menuItemId:String-Number, event:JSEvent | Boolean | Event executed when a Menu Item is selected. The selection will be prevented if the onMenuItemSelected returns false. 
+| onMenuItemSelected | menuItemId:String-Number, event:JSEvent | Boolean | Event executed when a Menu Item is selected. The selection will be prevented if the onMenuItemSelected returns false. |
+| onOpenToggled | event:JSEvent|  | Event executed when the user clicks on the open button to open or close the menu.  |
+
 
 # Sidenav API
 | Method | Params | Return       | Description
