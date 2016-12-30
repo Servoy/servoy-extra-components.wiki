@@ -39,6 +39,7 @@ To use the size classes just add one of them into the component's styleClass pro
 | Boolean         | closeOnSelect           | true  | Allow the user to select multiple options before closing the dropdown when set to false. |
 | Boolean         | selectOnClose           | false  | Select the highlighted option when closing the dropdown. |
 | Boolean         | openOnUnselect           | true | Open the dropdown menu when the user removes a tag. |
+| Boolean         | clearSerchTextOnSelect   | false | This option is relevant only in combination with 'closeOnSelect' is false. When set to true the search text is cleared each time the user select an option from the dropdown, mantaining the dropdown open. |
 | String          | dataProvider            |  | The dataprovider of the component. Show the dataprovider value as selected tokens. Multiple choices in dataProvider are separated by a new line character '\n'. |
 | Boolean         | enabled                 | true | The enable state of the component, default true.  |
 | String          | noMatchesFoundText      | No matches found | The message shown when no matches are found. |
