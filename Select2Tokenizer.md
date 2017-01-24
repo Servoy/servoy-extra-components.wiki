@@ -40,6 +40,7 @@ To use the size classes just add one of them into the component's styleClass pro
 | Boolean         | selectOnClose           | false  | Select the highlighted option when closing the dropdown. |
 | Boolean         | openOnUnselect           | true | Open the dropdown menu when the user removes a tag. |
 | Boolean         | clearSerchTextOnSelect   | false | This option is relevant only in combination with 'closeOnSelect' is false. When set to true the search text is cleared each time the user select an option from the dropdown, mantaining the dropdown open. |
+| Boolean         | containSearchText       | false | When set to true will search for any value containing the search term. By default will suggest all the items starting with the search term text. |
 | String          | dataProvider            |  | The dataprovider of the component. Show the dataprovider value as selected tokens. Multiple choices in dataProvider are separated by a new line character '\n'. |
 | Boolean         | enabled                 | true | The enable state of the component, default true.  |
 | String          | noMatchesFoundText      | No matches found | The message shown when no matches are found. |
@@ -62,5 +63,6 @@ Multiple entries are separated by a new line char '\n' |
 
 # Select2Tokenizer API
 
-There are currently no API available for select2tokenizer
-
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| requestFocus | mustExecuteOnFocusGainedMethod:Boolean |  | Request focus for the select2tokenizer. The user should press ENTER to open the dropdown list once the field has the focus. |
