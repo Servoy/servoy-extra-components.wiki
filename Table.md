@@ -1,5 +1,3 @@
-
-
 Servoy Extra Table is a **lightweight read-only** table. It can be used both in responsive forms and absolute forms.
 If used in responsive mode, its 'responsiveHeight' property must be set in *Properties View* (which is the fixed height it will occupy). 
 
