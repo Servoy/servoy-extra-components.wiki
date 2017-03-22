@@ -25,6 +25,8 @@ Incremental scrolling can be controlled/customized or virtually disabled by modi
 		fastScrollLoadThresholdFactor : 2.3
 	}
 
+The values above are the **default values that should be fine** for most situations. If you want to tweak them, here is what they mean:
+
 * **performanceSettings.minBatchSizeForRenderingMoreRows**: influences **the minimum of**:
   * how many rows around the initial visible area will be rendered initially;
   * (when scrolling) how many more rows get rendered each time in the direction of the scroll - in advance. This is done so that when the user scrolls, content is prepared for being shown. The **default value is 10**.
