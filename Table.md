@@ -75,3 +75,10 @@ If you modify any of these performance settings, please make sure that:
 	maxRenderedRows < maxLoadedRows
 	minBatchSizeForRenderingMoreRows  < maxRenderedRows (by a lot)
 	minBatchSizeForLoadingMoreRows < maxLoadedRows (by a lot)
+
+## 3. Columns size
+Columns width can be set as pixel value (ex. "50px"), as a percentage of the table width ( "25%" ), or it can be left empty, and in this case it will have an automatic value calculated to fill the table width;
+
+If the "autoResize" flag of a column is set, the width of the column will increase/decrease when the width of the table is increasing/decreasing (ex. the table is anchored to right, and the window is resized), in order to fill/empty the extra width of the table;
+
+In order to enable column resizing in the table UI, the "enableColumnResize" flag of the table component need to be set; 
