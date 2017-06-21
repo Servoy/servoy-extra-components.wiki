@@ -179,6 +179,8 @@ Examples
 | String          | iconCloseStyleClass     | fa fa-bars | Font Icon used as icon for the toggle button to open the side menu. |
 | Boolean         | open                    | true | If true the menu is open, when changed to false the menu slides away. Open cannot be set to false if the slidePosition is STATIC. |
 | String          | slidePosition | LEFT | defines to which side the menu slides out when closed. Possible values are LEFT, RIGHT and STATIC. A STATIC menu cannot slide away, is always open. |
+| String          | slideAnimation | SLIDE-MENU | type SLIDE-MENU the menu slides away and is not visible when 'open' is false; for the type COLLAPSE-MENU the menu is collapsed and only the icons are visible when the 'open' is false. |
+| String          | togglePosition | FIXED-TOGGLE | defines the position of the toggle button. possible values are FIXED-TOGGLE, SIDE-TOGGLE and HIDE-TOGGLE. |
 | String          | styleClass      |  | menu style Classes. |
 | Boolean         | visible | true  | if the menu is visible or not. |
 
