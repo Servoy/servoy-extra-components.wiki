@@ -1,0 +1,1 @@
+A basic component for displaying an image from media library in html img tag.
