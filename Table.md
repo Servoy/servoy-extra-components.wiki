@@ -83,4 +83,4 @@ If the "autoResize" flag of a column is set, the width of the column will increa
 
 In order to enable column resizing in the table UI, the "enableColumnResize" flag of the table component need to be set; 
 
-As for now there is no support for horizontal scrolling, you need to set the minimum width of the table to the sum of the columns width (the actual width for fixed columns and 1px for auto-resize columns width no width set)
+As for now there is no support for horizontal scrolling, you need to set the minimum width of the table to the sum of the columns width (the actual width for fixed columns and 1px for auto-resize columns with no width set)
