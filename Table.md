@@ -82,3 +82,5 @@ Columns width can be set as pixel value (ex. "50px"), as a percentage of the tab
 If the "autoResize" flag of a column is set, the width of the column will increase/decrease when the width of the table is increasing/decreasing (ex. the table is anchored to right, and the window is resized), in order to fill/empty the extra width of the table;
 
 In order to enable column resizing in the table UI, the "enableColumnResize" flag of the table component need to be set; 
+
+As for now there is no support for horizontal scrolling, you need to set the minimum width of the table to the sum of the columns width (the actual width for fixed columns and 1px for auto-resize columns width no width set)
