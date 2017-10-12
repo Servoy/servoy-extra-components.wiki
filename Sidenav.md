@@ -126,7 +126,9 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 | element selector | summary 
 | :--------------| :------------------------ |
+| .svy-extra-sidenav            | the root element, style is applied to the sidenav and to the tablesspanel |
 | .svy-sidenav                  | style the whole sidenav component |
+| .svy-sidenav-tablesspanel     | style the tablesspanel container |
 | .svy-sidenav-menu             | style the menu and all it's content |
 | .svy-sidenav-dropdown         | style the dropdown list in each menu level |
 | .svy-sidenav-item             | style the menu item in dropdown list |
@@ -173,11 +175,15 @@ Examples
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | Boolean         | animate           | true | The menu animates when opened/closed and when items are expanded/collapsed. |
 | Boolean         | enabled           | true  | The menu is disabled, menu items cannot be selected or expanded. If disabled the items cannot be selected/collapsed neither programmatically via API. |
+| Form | containedForm |  | The contained form property behaves as a tablesspanel container. The form is shown at the side of the menu and uses the same animation when the menu is opened or closed. |
 | String          | iconCollapseStyleClass  | fa fa-cart-down | Font Icon used as icon for the menu item when is expanded. |
 | String          | iconExpandStyleClass    | fa fa-caret-right | Font Icon used as icon for the menu item when is collapsed. |
 | String          | iconOpenStyleClass      | fa fa-bars | Font Icon used as icon for the toggle button to close the side menu. |
 | String          | iconCloseStyleClass     | fa fa-bars | Font Icon used as icon for the toggle button to open the side menu. |
 | Boolean         | open                    | true | If true the menu is open, when changed to false the menu slides away. Open cannot be set to false if the slidePosition is STATIC. |
+| String          | scrollbarPosition | LEFT | defines the position of the srollbar for the sidenav. Possible values are LEFT and RIGHT. |
+| Number          | sidenavWidth | 300 | the width, in pixel, of the sidenav menu; the containedForm will use the remaing width. The menu will use all the available width if sidenavWidth is set to 0. This option is ignored in a non-responsive form when the menu doesn't have a containedForm. |
+| Number          | responsiveHeight | 0 | the height, in pixel, of the sidenav menu in a responsive form; The menu will use all the necessary height if the height is set to 0. This option is ignored in non-responsive forms. |
 | String          | slidePosition | LEFT | defines to which side the menu slides out when closed. Possible values are LEFT, RIGHT and STATIC. A STATIC menu cannot slide away, is always open. |
 | String          | slideAnimation | SLIDE-MENU | type SLIDE-MENU the menu slides away and is not visible when 'open' is false; for the type COLLAPSE-MENU the menu is collapsed and only the icons are visible when the 'open' is false. |
 | String          | togglePosition | FIXED-TOGGLE | defines the position of the toggle button. possible values are FIXED-TOGGLE, SIDE-TOGGLE and HIDE-TOGGLE. |
