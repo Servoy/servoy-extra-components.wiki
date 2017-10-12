@@ -5,6 +5,7 @@ Eager to get started ? Check out this [**video intro**](https://youtu.be/u4LVCbU
 Sidenav is a 4-levels depth navigation component. Is a side menu with selectable and collapsible nested menu items.
 The user can select or expand one menu item per time; a selected menu item is automatically expanded. The developer can control the sidenav component programmatically by editing the element's runtime properties and using the element's API.
 The sidenav can slide in/out to the left side or to the right side.
+The component can be used as a tablesspanel container, having a containedForm on the side of the menu which animates together with the menu.
 The component is fully stylable with CSS3.
 
 ![Sidenav Component](http://content.screencast.com/users/paronne/folders/Jing/media/e81454f1-3356-42ea-b76a-3d18f295ca42/sidenav.png)
