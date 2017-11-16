@@ -186,7 +186,7 @@ Examples
 | Number          | sidenavWidth | 300 | the width, in pixel, of the sidenav menu; the containedForm will use the remaing width. The menu will use all the available width if sidenavWidth is set to 0. This option is ignored in a non-responsive form when the menu doesn't have a containedForm. |
 | Number          | responsiveHeight | 0 | the height, in pixel, of the sidenav menu in a responsive form; The menu will use all the necessary height if the height is set to 0. This option is ignored in non-responsive forms. |
 | String          | slidePosition | LEFT | defines to which side the menu slides out when closed. Possible values are LEFT, RIGHT and STATIC. A STATIC menu cannot slide away, is always open. |
-| String          | slideAnimation | SLIDE-MENU | type SLIDE-MENU the menu slides away and is not visible when 'open' is false; for the type COLLAPSE-MENU the menu is collapsed and only the icons are visible when the 'open' is false. |
+| String          | slideAnimation | SLIDE-MENU | type SLIDE-MENU the menu slides away and is not visible when 'open' is false; for the type COLLAPSE-MENU the menu is collapsed and only the icons are visible when the 'open' is false; the menu is auto-expanded when hovered. COLLAPSE-MENU-NOHOVER has the same behavior of COLLAPSE-MENU but it doesn't automatically expand when hovered; note sub-level menu items won't be accessible when collapsed in this case. |
 | String          | togglePosition | FIXED-TOGGLE | defines the position of the toggle button. possible values are FIXED-TOGGLE, SIDE-TOGGLE and HIDE-TOGGLE. |
 | String          | styleClass      |  | menu style Classes. |
 | Boolean         | visible | true  | if the menu is visible or not. |
