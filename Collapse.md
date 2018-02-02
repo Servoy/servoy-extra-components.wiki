@@ -208,16 +208,16 @@ There are several CSS class selectors you can use for fine-grained styling of th
 
 | element selector | summary 
 | :---------------------- | :------ |
-| .bts-extra-collapse                          | the root element; this is where the component's styleClass(es) is added when set |
-| .bts-extra-collapse-collapsible              | the collapsible container |
-| .bts-extra-collapse-header                   | the container holding the header element; this is where the collapsible's headerStyleClass(es) is added when set |
-| .bts-extra-collapse-header-container         | the container holding the header content and collapse icon |
-| .bts-extra-collapse-header-container.collapsed         | the container holding the header content and collapse icon when collapsed |
-| .bts-extra-collapse-header-content           | the container holding the header content |
-| .bts-extra-collapse-header-icon              | the icon span |
-| .bts-extra-collapse-collapsible-container    | the container holding one or more collapsible cards |
-| .bts-extra-collapse-card-body                | the container holding a single card or form; this is where the collapsible's bodyStyleClass(es) is added when set |
-| .bts-extra-collapse-card-body-container      | the container holding the content of a single card; this is where a card's styleClass(es) is added when set |
+| .svy-collapse                          | the root element; this is where the component's styleClass(es) is added when set |
+| .svy-collapse-collapsible              | the collapsible container |
+| .svy-collapse-header                   | the container holding the header element; this is where the collapsible's headerStyleClass(es) is added when set |
+| .svy-collapse-header-container         | the container holding the header content and collapse icon |
+| .svy-collapse-header-container.collapsed         | the container holding the header content and collapse icon when collapsed |
+| .svy-collapse-header-content           | the container holding the header content |
+| .svy-collapse-header-icon              | the icon span |
+| .svy-collapse-collapsible-container    | the container holding one or more collapsible cards |
+| .svy-collapse-card-body                | the container holding a single card or form; this is where the collapsible's bodyStyleClass(es) is added when set |
+| .svy-collapse-card-body-container      | the container holding the content of a single card; this is where a card's styleClass(es) is added when set |
 
 Example for this sample with component styleClass property set to 'questions' and the collapsible's headerStyleClass set to 'questions-header'
 
@@ -225,7 +225,7 @@ Example for this sample with component styleClass property set to 'questions' an
 
 <pre>
 /* Remove margin between the cards */
-.questions > div.bts-extra-collapse-collapsible {
+.questions > div.svy-collapse-collapsible {
 	margin-bottom: 0px;
 }
 
