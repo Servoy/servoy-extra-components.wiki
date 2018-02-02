@@ -17,7 +17,7 @@ Since the nature of this component involves content to flow, it is best suited f
 
 In its most simple form it will look like this
 
-<img src="https://github.com/Servoy/servoy-extra-components/wiki/collapse/images/collapse_basic.PNG" width="200">
+<img src="https://github.com/Servoy/servoy-extra-components/wiki/collapse/images/collapse_basic.png" width="200">
 
 This screenshot shows two "collapsibles" and the expanded "Collapsible #1" with three simple cards.
 
