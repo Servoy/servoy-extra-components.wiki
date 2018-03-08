@@ -14,7 +14,7 @@ The component has the following properties:
 | tabSeq| tabseq | null | Tab sequence number |
 | visible| visible| true | When false component is not visible |
 
-# Collapsible events
+# Image label events
 
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
