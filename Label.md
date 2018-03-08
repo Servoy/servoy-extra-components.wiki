@@ -24,3 +24,4 @@ The component has the following properties:
 | onActionMethodID| event:JSEvent | | Fired when you click the label|
 | onDoubleClickMethodID| event:JSEvent | | Fired when you double click the label|
 | onRightClickMethodID| event:JSEvent | | Fired when you right click the label|
+
