@@ -8,7 +8,7 @@ The component has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | dataProviderID | dataprovider | null | Dataprovider to display in the label |
 | displayTags | boolean | true | Label should display tags |
-| enabled | enabled | true | When false image has disabled appearance and actions do not work |
+| enabled | enabled | true | When false label has disabled appearance and actions do not work |
 | format | format | type default | Format for the dataprovider |
 | location | point | null | Label location |
 | size | dimension | null | Label size |
