@@ -84,3 +84,26 @@ If the "autoResize" flag of a column is set, the width of the column will increa
 In order to enable column resizing in the table UI, the "enableColumnResize" flag of the table component need to be set; 
 
 As for now there is no support for horizontal scrolling, you need to set the minimum width of the table to the sum of the columns width (the actual width for fixed columns and 1px for auto-resize columns with no width set)
+
+## 4. Table properties
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| columns | column[] | null | Table columns |
+| currentPage | int | 1 | Current page of the table |
+| foundset | foundset | form foundset | Table foundset |
+| pageSize | int | 20 | Table page size |
+| styleClass | styleclass | null | Additional style class(es) of the component |
+| selectionClass | styleclass | null | Additional style class(es) of the selected row of the component |
+| rowStyleClassDataprovider | dataprovider | null | Additional style class(es) of the component, given by a dataprovider |
+| tabSeq| tabseq | null | Tab sequence number |
+| visible| visible| true | When false component is not visible |
+| enableColumnResize | boolean | false | Whether columns can be resized from browser |
+| enableSort | boolean | true | Sort enable on table columns |
+| responsiveHeight | int | 300 | Height of the table in responsive form |
+| responsiveDynamicHeight | boolean | false | Whether height of the table in responsive form is dynamic |
+| minRowHeight | string | "25px" | Min height of the row |
+| sortupClass | styleclass | "table-servoyextra-sort-up" | CSS class for ascending sort of a column |
+| sortdownClass | styleclass | "table-servoyextra-sort-down" | CSS class for descending sort of a column |
+| sortDirection | string | null | 'up' or 'down' value indicating current sort direction |
+| performanceSettings | settings | null | See above for full explanation |
