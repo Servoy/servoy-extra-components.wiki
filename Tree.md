@@ -24,7 +24,16 @@ treeviewDataSet.addRow([5,		3,		'George',		'media:///user.png']);
 elements.mytree.setDataSet(treeviewDataSet);
 </pre>
 
-# DBTreeView API
+# Tree events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onNodeClicked | nodeID:object| | Fired when node in the tree is clicked. |
+| onNodeExpanded | nodeID:object| | Fired when node in the tree is expanded. |
+| onNodeCollapsed | nodeID:object| | Fired when node in the tree is collapsed. |
+| onNodeSelected | nodeID:object| | Fired when node in the tree is selected. |
+
+# Tree API
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
