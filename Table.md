@@ -107,3 +107,40 @@ As for now there is no support for horizontal scrolling, you need to set the min
 | sortdownClass | styleclass | "table-servoyextra-sort-down" | CSS class for descending sort of a column |
 | sortDirection | string | null | 'up' or 'down' value indicating current sort direction |
 | performanceSettings | settings | null | See above for full explanation |
+
+## 5. Column custom type
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| dataprovider | dataprovider | null | Column dataprovider to be displayed in table cell |
+| format | format | type default | Format for the dataprovider |
+| headerStyleClass | styleclass | null | Header styleclass to be added |
+| headerText | tagstring | null | Header text |
+| styleClass | styleclass | null | Additional style class(es) to be added to the column |
+| styleClassDataprovider | dataprovider | null | Additional style class(es) to be added to the column, given by dataprovider |
+| valuelist | valuelist | null | Column valuelist |
+| width | string | 'auto' | Column width (see Column size section) |
+| autoResize | boolean | false | Column autoresize (see Column size section) |
+| showAs | string | 'auto' | Type of the text, can be 'text' , 'html' or 'sanitizedHtml' |
+
+## 6. Table events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onCellClick| foundsetindex: int , columnindex: int, record: record, event: JSEvent | | Fired when you click a cell in table|
+| onCellDoubleClick | foundsetindex: int , columnindex: int, record: record, event: JSEvent | boolean | Fired when you double click a table cell|
+| onCellRightClick | foundsetindex: int , columnindex: int, record: record, event: JSEvent | boolean | Fired when you right click a table cell|
+| onHeaderClick | columnindex: int , sortdirection: string, event: JSEvent | boolean | Fired when you click a table header. Sort direction can be 'up' or 'down'|
+| onFocusGainedMethodID | event:JSEvent | | Fired when table gets focus|
+| onFocusLostMethodID | event:JSEvent | | Fired when table looses focus|
+
+## 7. Table API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+|requestFocus | mustExecuteOnFocusGainedMethod: boolean |  | Gives focus to the table. Parameter decides if focus event will be called. |
+|getColumnsCount|  | int | Returns number of columns. |
+|getColumn| index: int | column | Returns a column by index. |
+|newColumn| dataprovider: string, [index: int] | column | Creates a new column. |
+|removeColumn| index: int | boolean | Remove a column. |
+|removeAllColumns| | boolean | Remove all columns from table. |
