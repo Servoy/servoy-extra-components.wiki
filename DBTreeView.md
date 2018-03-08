@@ -45,17 +45,17 @@ The component has only one public property, component should be handled via API:
 | removeAllRoots |  | | Remove all root foundsets. |
 | refresh |  | | Refresh the tree display. |
 | isNodeExpanded| pk:object[] | boolean | Returns if a node in tree is expanded. The path is given by an array of foundset primary keys, one pk for each level of the tree |
-| setExpandNode | pk:object[] , state:boolean | |Set expand state on node identified by array of primary keys. |
-| setNodeLevelVisible | level:int , visible:boolean | | Expand or collapse tree to certain level. |
-| setTextDataprovider | datasource:string , textdataprovider:string | | Set dataprovider that will be displed for a foundset from the tree(each level in tree has foundset as a model). |
-| setNRelationName | datasource:string , nrelationname:string | |  Set relation for displaying a datasource foundset. |
-| setHasCheckBoxDataprovider | datasource:string , hascheckboxdataprovider:string | |  Set dataprovider for deciding if checkbox will be displayed for a certain foundset (tree level). |
-| setCallBackInfo | datasource:string , callbackfunction:function, param:string | |  Set callback method that will be called when expanding/collapsing a node in a foundset(tree level). |
-| setCheckBoxValueDataprovider | datasource:string , checkboxvaluedataprovider:string | |  Set dataprovider for the checkbox value to show(checked/unchecked).  |
-| setMethodToCallOnCheckBoxChange | datasource:string , callbackfunction:function, param:string | |  Set callback method that will be called when checkbox is clicked/changed. |
-| setToolTipTextDataprovider | datasource:string , tooltiptextdataprovider:string | |  Set dataprovider for the tooltip text displayed for a datasource foundset. |
-| setImageURLDataprovider | datasource:string , imageurldataprovider:string | |  Set dataprovider for the image displayed in tree node for a datasource foundset. |
-| setChildSortDataprovider | datasource:string , childsortdataprovider:string | |  Set the dataprovider name to retrieve column name and sort order for the child nodes. The provided data must be a string of form : column_name_used_for_sort sort_order(asc or desc). |
-| setMethodToCallOnDoubleClick | datasource:string , callbackfunction:function, param:string | | Set callback info for a datasource foundset doubleclick event. |
+| setExpandNode | pk: object[] , state: boolean | |Set expand state on node identified by array of primary keys. |
+| setNodeLevelVisible | level: int , visible: boolean | | Expand or collapse tree to certain level. |
+| setTextDataprovider | datasource: string , textdataprovider: string | | Set dataprovider that will be displed for a foundset from the tree(each level in tree has foundset as a model). |
+| setNRelationName | datasource: string , nrelationname: string | |  Set relation for displaying a datasource foundset. |
+| setHasCheckBoxDataprovider | datasource: string , hascheckboxdataprovider: string | |  Set dataprovider for deciding if checkbox will be displayed for a certain foundset (tree level). |
+| setCallBackInfo | datasource: string , callbackfunction: function, param: string | |  Set callback method that will be called when expanding/collapsing a node in a foundset(tree level). |
+| setCheckBoxValueDataprovider | datasource: string , checkboxvaluedataprovider: string | |  Set dataprovider for the checkbox value to show(checked/unchecked).  |
+| setMethodToCallOnCheckBoxChange | datasource: string , callbackfunction :function, param: string | |  Set callback method that will be called when checkbox is clicked/changed. |
+| setToolTipTextDataprovider | datasource: string , tooltiptextdataprovider: string | |  Set dataprovider for the tooltip text displayed for a datasource foundset. |
+| setImageURLDataprovider | datasource: string , imageurldataprovider: string | |  Set dataprovider for the image displayed in tree node for a datasource foundset. |
+| setChildSortDataprovider | datasource: string , childsortdataprovider: string | |  Set the dataprovider name to retrieve column name and sort order for the child nodes. The provided data must be a string of form : column_name_used_for_sort sort_order(asc or desc). |
+| setMethodToCallOnDoubleClick | datasource: string , callbackfunction: function, param: string | | Set callback info for a datasource foundset doubleclick event. |
 | setSelectionPath | pk:object[] | | Sets selected node in the tree. The path is given by an array of foundset primary keys, one pk for each level of the tree |
 | getSelectionPath |  | object[] | Gets selected node in the tree. The path is given by an array of foundset primary keys, one pk for each level of the tree |
