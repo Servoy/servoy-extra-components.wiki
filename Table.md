@@ -144,3 +144,6 @@ As for now there is no support for horizontal scrolling, you need to set the min
 |newColumn| dataprovider: string, [index: int] | column | Creates a new column. |
 |removeColumn| index: int | boolean | Remove a column. |
 |removeAllColumns| | boolean | Remove all columns from table. |
+
+Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element. 
+Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a fixed size.
