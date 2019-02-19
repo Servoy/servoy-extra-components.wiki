@@ -8,6 +8,7 @@ The component has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | foundset | foundset | null | For each record in foundset one form component will be displayed |
 | containedForm | formcomponent | null | The form component that will be displayed |
+| pageLayout | string | "cardview" | Layout type, can be cardview (multiple forms per row) or listview (single form per row). |
 | responsivePageSize | int | 0 | Number of containers to fit in one page. |
 | styleClass | styleClass |svy-listformcomponent | Styleclass of the component |
 
