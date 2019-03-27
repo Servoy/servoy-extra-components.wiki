@@ -101,7 +101,7 @@ As for now there is no support for horizontal scrolling, you need to set the min
 | enableColumnResize | boolean | false | Whether columns can be resized from browser |
 | enableSort | boolean | true | Sort enable on table columns |
 | responsiveHeight | int | 300 | Height of the table in responsive form |
-| responsiveDynamicHeight | boolean | false | Whether height of the table in responsive form is dynamic |
+| responsiveDynamicHeight | boolean | false | When is set, the height is defined by the number of rows; if the calculated height exceeds 'responsiveHeight', then the later will be used as height |
 | minRowHeight | string | "25px" | Min height of the row |
 | sortupClass | styleclass | "table-servoyextra-sort-up" | CSS class for ascending sort of a column |
 | sortdownClass | styleclass | "table-servoyextra-sort-down" | CSS class for descending sort of a column |
