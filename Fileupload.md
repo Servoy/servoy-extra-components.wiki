@@ -9,6 +9,7 @@ The component has the following properties:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| accept | tagstring | */\* | Valid file types (could be comma separated file extensions ".csv, .txt" or valid mime types "text/*" or "text/css"). Drop zone validation styles work just with explicit filetypes.  |
 | dataProviderID | dataprovider | null | Dataprovider where file is saved |
 | displayTags | boolean | true | The mesages displayed should resolve tags |
 | enabled | enabled | true | When false upload has disabled appearance and actions do not work |
