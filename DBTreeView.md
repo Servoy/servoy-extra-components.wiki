@@ -36,6 +36,9 @@ The component has only one public property, component should be handled via API:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| autoRefresh| boolean| true | When false component will not autorefresh |
+| enabled| boolean| true | When false component is not enabled |
+| responsiveHeight| int | true | Set component max height in responsive layout|
 | visible| visible| true | When false component is not visible |
 
 # DBTreeView API
