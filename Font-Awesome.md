@@ -6,12 +6,14 @@ The component has the following properties:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| faclass | string | fa | font awesome class of the icon to show |
+| faclass* | string | fa | font awesome class of the icon to show |
 | enabled | enabled | true | When false icon has disabled appearance and actions do not work |
 | size | dimension | null | Component size |
 | styleClass | styleclass | null | Additional style class(es) of the component |
 | toolTipText | tagstring | null | Icon tooltip |
 | visible| visible| true | When false component is not visible |
+
+* starting with 2019.06 release the default value changed from null to 'fa'. 'fa' is not automatically appended anymore
 
 # FontAwesome label events
 
