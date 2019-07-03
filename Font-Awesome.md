@@ -6,7 +6,7 @@ The component has the following properties:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| faclass | string | null | font awesome class of the icon to show |
+| faclass | string | fa | font awesome class of the icon to show |
 | enabled | enabled | true | When false icon has disabled appearance and actions do not work |
 | size | dimension | null | Component size |
 | styleClass | styleclass | null | Additional style class(es) of the component |
