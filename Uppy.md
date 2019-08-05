@@ -107,7 +107,22 @@ An object detailing a file's transfer progress with the following properties:
 | onUploadComplete | successfulFiles:[uppyFile[]](#uppyfile-type),<br>sfailedFiles:[uppyFile[]](#uppyfile-type) | | Fired when the upload of all files is complete |
 | onModalOpened | | | Fired when the uppy modal is opened |
 | onModalClosed | | | Fired when the uppy modal is closed |
-| onRestrictionFailed | file:[uppyFile](#uppyfile-type), <br/>error:String | | Fired when a file violates certain restrictions(#uppyrestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
+| onRestrictionFailed | file:[uppyFile](#uppyfile-type), <br/>error:String | | Fired when a file violates certain [restrictions](#uppyrestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
 | onDataChangeMethodID | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Fired when the upload goes directly to a dataprovider and that dataprovider has changed (because a different file has been uploaded) |
 
 # Uppy API
+
+| Method | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| [reset](#reset) | | [collapsible](#collapsible-type) | Creates and returns an new collapsible. |
+| [initialize](#initialize) | | [card](#card-type) | Creates and returns an new card. |
+| [openModal](#openModal) | | [card](#card-type) | Returns the card with the given cardId. |
+| [closeModal](#closeModal) | | | Adds the given collapsible to the component. |
+| [upload](#upload) | | | Sets all the collapsible of this component at once |
+| [retryAll](#retryAll) | | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [cancelAll](#cancelAll) | fileID:String | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [retryUpload](#retryUpload) | [index:Number] | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [info](#info) | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [getFiles](#getFiles) | | [uppyFile[]](#uppyfile) | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [getFile](#getFile) | fileID:String | [uppyFile](#uppyfile) | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [removeFile](#removeFile) | fileID:String | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
