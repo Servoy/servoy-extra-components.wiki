@@ -7,6 +7,7 @@ The Uppy component is a Servoy wrapper of the [Uppy](https://uppy.io/) file uplo
   * [uppyRestriction type](#uppy-restriction-type)
   * [metaField type](#meta-field-type)
   * [uppyFile type](#uppy-file-type)
+  * [progress type](#progress-type)
 * [Uppy events](#uppy-events)
 * [Uppy API](#uppy-api)
 * [Custom styling](#custom-styling)
@@ -57,9 +58,9 @@ maxNumberOfFiles also affects the number of files a user is able to select via t
 
 ## metaField type
 
-An array of UI field objects that will be shown when a user clicks the “edit” button on that file. Configuring this enables the “edit” button on file cards. Each object requires: id, the name of the meta field. Note: this will also be used in CSS/HTML as part of the id attribute, so it’s better to avoid using characters like periods, semicolons, etc.
-name, the label shown in the interface.
-placeholder, the text shown when no value is set in the field.
+Meta fields can be added to the component and will be shown when a user clicks the “edit” button on a specific file. Adding meta fields enables the “edit” button on file cards.
+
+Currently, meta fields cannot be provided to the onFileUploaded handler. Meta fields can only be taken from an uppyFile object that can be retrieved via getFiles(), getFile() or from any other event other than the onFileUploaded that receives and uppyFile parameter.
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
@@ -68,5 +69,32 @@ placeholder, the text shown when no value is set in the field.
 | placeholder | String | null | the text shown when no value is set in the field. |
 
 ## uppyFile type
+
+uppyFiles can be retrieved via the getFiles() or getFile(fileID) API calls or will be passed as parameter to some of the handlers of the component.
+
+An uppy file has the following properties:
+
+| Property   | Type          | Description
+| :--------- | :--------------| :-------------------------------------------------------------------|
+| id | String | the ID of the file used in the component. |
+| name | String | the file's name. |
+| extension | String | the file extension (e.g. '.jpg') |
+| type | String | the file's mime type (e.g. 'image/jpeg'). |
+| size | Integer | the file size in bytes. |
+| metaFields | Object | a key/value map of all meta fields of the file. |
+| progress | [progress](progress-type) | the file's progress as a progress object. |
+
+## progress type
+
+An object detailing a file's transfer progress with the following properties:
+
+| Property   | Type          | Description
+| :--------- | :--------------| :-------------------------------------------------------------------|
+| bytesTotal | Integer | the total number of bytes to be uploaded. |
+| bytesUploaded | Integer | the number of bytes uploaded. |
+| percentage | Integer | the percentage uploaded |
+| uploadComplete | Boolean | whether the file has been successfully uploaded. |
+| uploadStarted | Date | the date on which the upload has been started |
+
 # Uppy events
 # Uppy API
