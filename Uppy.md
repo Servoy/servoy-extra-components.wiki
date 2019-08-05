@@ -82,7 +82,7 @@ An uppy file has the following properties:
 | type | String | the file's mime type (e.g. 'image/jpeg'). |
 | size | Integer | the file size in bytes. |
 | metaFields | Object | a key/value map of all meta fields of the file. |
-| progress | [progress](progress-type) | the file's progress as a progress object. |
+| progress | [progress](#progress-type) | the file's progress as a progress object. |
 
 ## progress type
 
