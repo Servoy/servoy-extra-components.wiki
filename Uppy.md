@@ -19,7 +19,7 @@ The component offers these properties to control its behaviour:
 
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| dataProviderID| dataProvider| null| When set, the component uploads directly to a dataprovider |
+| dataProviderID| dataProvider| null| When set, the component uploads directly to a dataprovider. The preferred way is to not attach a dataprovider, as it is cumbersome with multiple uploads. Assign a `onFileUploaded `handler instead. |
 | autoProceed| Boolean | false | By default Uppy will wait for an upload button to be pressed in the UI, or an .upload() method to be called, before starting an upload. Setting this to autoProceed: true will start uploading automatically after the first file is selected. |
 | allowMultipleUploads | Boolean| true | Whether to allow multiple upload batches. This means multiple calls to .upload(), or a user adding more files after already uploading some. An upload batch is made up of the files that were added since the previous .upload() call. <br><br>With this option set to true, users can upload some files, and then add more files and upload those as well. A model use case for this is uploading images to a gallery or adding attachments to an email. <br><br>With this option set to false, users can upload some files, and you can listen for the ‘complete’ event to continue to the next step in your app’s upload flow. A typical use case for this is uploading a new profile picture. |
 | restrictions | [uppyRestriction[]](#uppy-restriction-type) | null| Optionally, provide rules and conditions to limit the type and/or number of files that can be selected. |
