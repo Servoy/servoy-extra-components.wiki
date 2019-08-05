@@ -114,15 +114,15 @@ An object detailing a file's transfer progress with the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [reset](#reset) | | | Stop all uploads in progress and clear file selection, set progress to 0. Basically, return things to the way they were before any user input. |
-| [initialize](#initialize) | | | Re-initializes the component. |
-| [openModal](#openModal) | | | Shows the Uppy modal (only if `inline` property is set to false). |
-| [closeModal](#closeModal) | | | Hides the Uppy modal. |
-| [upload](#upload) | | | Start uploading selected files. |
-| [retryAll](#retryAll) | | | Retry all uploads (after an error, for example). |
-| [cancelAll](#cancelAll) | fileID:String | | Cancel all uploads, reset progress and remove all files. |
-| [retryUpload](#retryUpload) | fileID:String | | Retry an upload (after an error, for example). |
-| [info](#info) | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
-| [getFiles](#getFiles) | | [uppyFile[]](#uppyfile) | Get an array of all file objects in Uppy. |
-| [getFile](#getFile) | fileID:String | [uppyFile](#uppyfile) | Get a specific file object by its ID. |
-| [removeFile](#removeFile) | fileID:String | | Remove a file from Uppy. |
+| [reset] | | | Stop all uploads in progress and clear file selection, set progress to 0. Basically, return things to the way they were before any user input. |
+| [initialize] | | | Re-initializes the component. |
+| [openModal] | | | Shows the Uppy modal (only if `inline` property is set to false). |
+| [closeModal] | | | Hides the Uppy modal. |
+| [upload] | | | Start uploading selected files. |
+| [retryAll] | | | Retry all uploads (after an error, for example). |
+| [cancelAll] | fileID:String | | Cancel all uploads, reset progress and remove all files. |
+| [retryUpload] | fileID:String | | Retry an upload (after an error, for example). |
+| [info] | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Sets a message in state, with optional details. The types supported are info, warning, success or error. |
+| [getFiles] | | [uppyFile[]](#uppyfile) | Get an array of all file objects in Uppy. |
+| [getFile] | fileID:String | [uppyFile](#uppyfile) | Get a specific file object by its ID. |
+| [removeFile] | fileID:String | | Remove a file from Uppy. |
