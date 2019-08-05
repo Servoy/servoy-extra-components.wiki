@@ -99,10 +99,10 @@ An object detailing a file's transfer progress with the following properties:
 # Uppy events
 
 | Event | Params | Return       | Description
-| :--------- |:--------------| :----------------------:| :-------------------------------------------------------------------|
-| onFileUploaded | Packages.com.servoy.j2db.server.ngclient.MediaResourcesServlet$FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods getName(), getBytes(), getContentType() and lastModified(). Servoy will probably provide a JSUploadFile object that would make this nicer |
+| :--------- |:-------------------| :-----------------:| :-------------------------------------------------------------------|
+| onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods getName(), getBytes(), getContentType() and lastModified(). Servoy will probably provide a JSUploadFile object that would make this nicer |
 | onFileAdded | fileAdded:[uppyFile](#uppyfile-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
-| onBeforeFileAdded | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onBeforeFileAdded | fileToAdd:[uppyFile](#uppyfile-type), <br/>files:[uppyFile[]](#uppyfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
 | onFileRemoved | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
 | onUploadComplete | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
 | onModalOpened | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
