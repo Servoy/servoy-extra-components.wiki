@@ -100,15 +100,14 @@ An object detailing a file's transfer progress with the following properties:
 
 | Event | Params | Return       | Description
 | :--------- |:-------------------| :-----------------:| :-------------------------------------------------------------------|
-| onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods getName(), getBytes(), getContentType() and lastModified(). Servoy will probably provide a JSUploadFile object that would make this nicer |
+| onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods `getName()`, `getBytes()`, `getContentType()` and `lastModified()`. Servoy will probably provide a JSUploadFile object that would make this nicer |
 | onFileAdded | fileAdded:[uppyFile](#uppyfile-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
 | onBeforeFileAdded | fileToAdd:[uppyFile](#uppyfile-type), <br/>files:[uppyFile[]](#uppyfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
-| onFileRemoved | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onUploadComplete | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onModalOpened | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onModalOpened | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onModalClosed | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onRestrictionFailed | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
-| onDataChangeMethodID | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onFileRemoved | fileRemoved:[uppyFile](#uppyfile-type) | | Fired when a file is removed from the list of files to upload |
+| onUploadComplete | successfulFiles:[uppyFile[]](#uppyfile-type),<br>sfailedFiles:[uppyFile[]](#uppyfile-type) | | Fired when the upload of all files is complete |
+| onModalOpened | | | Fired when the uppy modal is opened |
+| onModalClosed | | | Fired when the uppy modal is closed |
+| onRestrictionFailed | file:[uppyFile](#uppyfile-type), <br/>error:String | | Fired when a file violates certain restrictions(#uppyrestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
+| onDataChangeMethodID | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Fired when the upload goes directly to a dataprovider and that dataprovider has changed (because a different file has been uploaded) |
 
 # Uppy API
