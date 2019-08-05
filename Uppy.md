@@ -1,5 +1,7 @@
 The Uppy component is a Servoy wrapper of the [Uppy](https://uppy.io/) file uploader.
 
+![Uppy demo](https://github.com/transloadit/uppy/blob/master/assets/uppy-demo.gif)
+
 ## Table of contents
 * [Uppy properties](#uppy-properties)
 * [Custom types](#custom-types)
@@ -10,7 +12,6 @@ The Uppy component is a Servoy wrapper of the [Uppy](https://uppy.io/) file uplo
   * [progress type](#progress-type)
 * [Uppy events](#uppy-events)
 * [Uppy API](#uppy-api)
-* [Custom styling](#custom-styling)
 
 # Uppy properties
 
