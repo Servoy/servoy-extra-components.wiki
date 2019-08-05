@@ -12,6 +12,35 @@ The Uppy component is a Servoy wrapper of the [Uppy](https://uppy.io/) file uplo
 * [Custom styling](#custom-styling)
 
 # Uppy properties
+
+The component offers these properties to control its behaviour:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| dataProviderID| dataProvider| null| When set, the component uploads directly to a dataprovider |
+| autoProceed| Boolean | false | By default Uppy will wait for an upload button to be pressed in the UI, or an .upload() method to be called, before starting an upload. Setting this to autoProceed: true will start uploading automatically after the first file is selected. |
+| allowMultipleUploads | Boolean| true | Whether to allow multiple upload batches. This means multiple calls to .upload(), or a user adding more files after already uploading some. An upload batch is made up of the files that were added since the previous .upload() call. <br><br>With this option set to true, users can upload some files, and then add more files and upload those as well. A model use case for this is uploading images to a gallery or adding attachments to an email. <br><br>With this option set to false, users can upload some files, and you can listen for the ‘complete’ event to continue to the next step in your app’s upload flow. A typical use case for this is uploading a new profile picture. |
+| restrictions | [uppyRestriction[]](#uppy-restriction-type) | null| Optionally, provide rules and conditions to limit the type and/or number of files that can be selected. |
+| language | String | English | One of the language packs shipped (currently English, Spanish, German, French, Durch and Italian)<br><br>If you need to provide your own translations, use the locale property. |
+| showProgressDetails | Boolean | false | By default, progress in Status Bar is shown as a simple percentage. If you would like to also display remaining upload size and time, set this to true. |
+| hideUploadButton | Boolean | false | Hide the upload button. Use this if you are providing a custom upload button somewhere, and using the uppy.upload() API. |
+| hideRetryButton | Boolean | false | Hide the retry button. Use this if you are providing a custom retry button somewhere, and using the uppy.retryAll() or uppy.retryUpload(fileID) API. |
+| hideCancelButton | Boolean | false | Hide the cancel button. Use this if you are providing a custom retry button somewhere, and using the uppy.cancelAll() API. |
+| hideProgressAfterFinish | Boolean | false | Hide Status Bar after the upload has finished. |
+| showSelectedFiles | Boolean | true | Show the list (grid) of selected files with preview and file name. In case you are showing selected files in your own app’s UI and want the Uppy Dashboard to just be a picker, the list can be hidden with this option. |
+| note | String | null | Optionally, specify a string of text that explains something about the upload for the user. This is a place to explain any restrictions that are put in place. For example: 'Images and video only, 2–3 files, up to 1 MB'. |
+| metaFields | [metaField[]](#meta-field-type) | null | An array of UI field objects that will be shown when a user clicks the “edit” button on that file. Configuring this enables the “edit” button on file cards. Each object requires:<br><br><ul><li>id, the name of the meta field. Note: this will also be used in CSS/HTML as part of the id attribute, so it’s better to avoid using characters like periods, semicolons, etc.</li><li>name, the label shown in the interface.</li><li>placeholder, the text shown when no value is set in the field.</li></ul><br><br>Note: these fields are currently not available in the onFileUploaded handler and can only be retrieved in the onUploadComplete handler or when the files are fetched via getFiles() or getFile() |
+| closeModalOnClickOutside | Boolean | false | Set to true to automatically close the modal when the user clicks outside of it. | 
+| closeAfterFinish | Boolean | false | Set to true to automatically close the modal when all current uploads are complete. You can use this together with the allowMultipleUploads: false option in Uppy Core to create a smooth experience when uploading a single (batch of) file(s).<br><br>With this option, the modal is only automatically closed when uploads are complete and successful. If some uploads failed, the modal stays open so the user can retry failed uploads or cancel the current batch and upload an entirely different set of files instead.<br><br>Setting allowMultipleUploads: false is strongly recommended when using this option. With multiple upload batches, the auto-closing behavior can be very confusing for users. | 
+| disablePageScrollWhenModalOpen | Boolean | true | Page scrolling is disabled by default when the Dashboard modal is open, so when you scroll a list of files in Uppy, the website in the background stays still. Set to false to override this behaviour and leave page scrolling intact. |
+| animateOpenClose | Boolean | true | Add light animations when the modal dialog is opened or closed, for a more satisfying user experience. | 
+| proudlyDisplayPoweredByUppy | Boolean | true | Uppy is provided to the world for free by the team behind Transloadit. In return, we ask that you consider keeping a tiny Uppy logo at the bottom of the Dashboard, so that more people can discover and use Uppy.<br><br>This is, of course, entirely optional. Just set this option to false if you do not wish to display the Uppy logo. | 
+| disableStatusBar | Boolean | false | Dashboard ships with the StatusBar plugin that shows upload progress and pause/resume/cancel buttons. If you want, you can disable the StatusBar to provide your own custom solution. | 
+| disableInformer | Boolean | false | Dashboard ships with the Informer plugin that notifies when the browser is offline, or when it is time to say cheese if Webcam is taking a picture. If you want, you can disable the Informer and/or provide your own custom solution. | 
+| hideCancelButton | Boolean | false | Hide the cancel button. Use this if you are providing a custom retry button somewhere, and using the uppy.cancelAll() API. |
+| disableThumbnailGenerator | Boolean | false | Uppy ships with the ThumbnailGenerator plugin that adds small resized image thumbnails to images, for preview purposes only. If you want, you can disable the ThumbnailGenerator and/or provide your own custom solution. |
+
+
 # Custom types
 ## uppyRestriction type
 
@@ -31,6 +60,12 @@ maxNumberOfFiles also affects the number of files a user is able to select via t
 An array of UI field objects that will be shown when a user clicks the “edit” button on that file. Configuring this enables the “edit” button on file cards. Each object requires: id, the name of the meta field. Note: this will also be used in CSS/HTML as part of the id attribute, so it’s better to avoid using characters like periods, semicolons, etc.
 name, the label shown in the interface.
 placeholder, the text shown when no value is set in the field.
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| id | String | null | the name of the meta field. Note: this will also be used in CSS/HTML as part of the id attribute, so it’s better to avoid using characters like periods, semicolons, etc. |
+| name | String | null | the label shown in the interface. |
+| placeholder | String | null | the text shown when no value is set in the field. |
 
 ## uppyFile type
 # Uppy events
