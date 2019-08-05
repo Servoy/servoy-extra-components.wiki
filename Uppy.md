@@ -97,4 +97,18 @@ An object detailing a file's transfer progress with the following properties:
 | uploadStarted | Date | the date on which the upload has been started |
 
 # Uppy events
+
+| Event | Params | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onFileUploaded | Packages.com.servoy.j2db.server.ngclient.MediaResourcesServlet$FileUploadData | | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods getName(), getBytes(), getContentType() and lastModified(). Servoy will probably provide a JSUploadFile object that would make this nicer |
+| onFileAdded | fileAdded:[uppyFile](#uppyfile-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
+| onBeforeFileAdded | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onFileRemoved | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onUploadComplete | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onModalOpened | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onModalOpened | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onModalClosed | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onRestrictionFailed | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+| onDataChangeMethodID | event:JSEvent, <br/>card:[card](#card-type), <br/>collapsible:[collapsible](#collapsible-type), <br/>cardIndex:Number, <br/>collapsibleIndex:Number | | Fired when a card is clicked |
+
 # Uppy API
