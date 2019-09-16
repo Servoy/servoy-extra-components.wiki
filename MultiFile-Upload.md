@@ -1,3 +1,5 @@
+Added in version v2.0.0
+
 The MultiFile Upload component is a slick and powerful file uploader. It allows users to drag and drop (or select) a number of files and review them before upload. The component supports several languages, meta fields that allow users to enter additional information for each file, file restrictions and an extensive API and events to interact with the component.
 
 ![MultiFile Upload demo](https://github.com/transloadit/uppy/blob/master/assets/uppy-demo.gif)
