@@ -88,13 +88,13 @@ An object detailing a file's transfer progress with the following properties:
 | Event | Params | Return       | Description
 | :--------- |:-------------------| :-----------------:| :-------------------------------------------------------------------|
 | onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods `getName()`, `getBytes()`, `getContentType()` and `lastModified()`. Servoy will probably provide a JSUploadFile object that would make this nicer |
-| onFileAdded | fileAdded:[uploadFile](#multifile-upload-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
-| onBeforeFileAdded | fileToAdd:[uploadFile](#multifile-upload-type), <br/>files:[uploadFile[]](#multifile-upload-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
-| onFileRemoved | fileRemoved:[uploadFile](#multifile-upload-type) | | Fired when a file is removed from the list of files to upload |
-| onUploadComplete | successfulFiles:[uploadFile[]](#multifile-upload-type),<br>sfailedFiles:[uploadFile[]](#multifile-upload-type) | | Fired when the upload of all files is complete |
+| onFileAdded | fileAdded:[uploadFile](#uploadfile-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
+| onBeforeFileAdded | fileToAdd:[uploadFile](#uploadfile-type), <br/>files:[uploadFile[]](#uploadfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
+| onFileRemoved | fileRemoved:[uploadFile](#uploadfile-type) | | Fired when a file is removed from the list of files to upload |
+| onUploadComplete | successfulFiles:[uploadFile[]](#uploadfile-type),<br>sfailedFiles:[uploadFile[]](#uploadfile-type) | | Fired when the upload of all files is complete |
 | onModalOpened | | | Fired when the modal is opened |
 | onModalClosed | | | Fired when the modal is closed |
-| onRestrictionFailed | file:[uploadFile](#multifile-upload-type), <br/>error:String | | Fired when a file violates certain [restrictions](#uploadRestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
+| onRestrictionFailed | file:[uploadFile](#uploadfile-type), <br/>error:String | | Fired when a file violates certain [restrictions](#uploadRestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
 | onDataChangeMethodID | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Fired when the upload goes directly to a dataprovider and that dataprovider has changed (because a different file has been uploaded) |
 
 # MultiFile Upload API
