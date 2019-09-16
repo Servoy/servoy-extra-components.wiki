@@ -87,7 +87,7 @@ An object detailing a file's transfer progress with the following properties:
 
 | Event | Params | Return       | Description
 | :--------- |:-------------------| :-----------------:| :-------------------------------------------------------------------|
-| onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods `getName()`, `getBytes()`, `getContentType()` and `lastModified()`. Servoy will probably provide a JSUploadFile object that would make this nicer |
+| onFileUploaded | FileUploadData:[JSUpload] |  | Fired when a file is uploaded and receives the file uploaded as a JSUpload object |
 | onFileAdded | fileAdded:[uploadFile](#uploadfile-type) | | Fired when a file has been added to the list of files |
 | onBeforeFileAdded | fileToAdd:[uploadFile](#uploadfile-type), <br/>files:[uploadFile[]](#uploadfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
 | onFileRemoved | fileRemoved:[uploadFile](#uploadfile-type) | | Fired when a file is removed from the list of files to upload |
