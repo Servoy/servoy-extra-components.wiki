@@ -40,7 +40,7 @@ Optionally, provide rules and conditions to limit the type and/or number of file
 | maxFileSize | Number | null | maximum file size in bytes for each individual file |
 | maxNumberOfFiles | Number | null | total number of files that can be selected |
 | minNumberOfFiles | Number | null | minimum number of files that must be selected before the upload |
-| allowedFileTypes | String | null | array of wildcards image/*, exact mime types image/jpeg, or file extensions .jpg: ['image/*', '.jpg', '.jpeg', '.png', '.gif'] |
+| allowedFileTypes | String | null | array of wildcards image/\*, exact mime types image/jpeg, or file extensions .jpg: ['image/\*', '.jpg', '.jpeg', '.png', '.gif'] |
 
 maxNumberOfFiles also affects the number of files a user is able to select via the system file dialog in UI plugins like DragDrop, FileInput and Dashboard: when set to 1, they will only be able to select a single file. When null or another number is provided, they will be able to select multiple files.
 
