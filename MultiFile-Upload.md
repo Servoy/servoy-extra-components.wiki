@@ -7,7 +7,7 @@ The MultiFile Upload component is a slick and powerful file uploader. It allows 
 * [Custom types](#custom-types)
   * [uploadRestriction type](#uploadrestriction-type)
   * [metaField type](#metafield-type)
-  * [uploadFile type](#uploadfile-type-type)
+  * [uploadFile type](#uploadfile-type)
   * [progress type](#progress-type)
 * [MultiFile Upload events](#multifile-upload-events)
 * [MultiFile Upload API](#multifile-upload-api)
