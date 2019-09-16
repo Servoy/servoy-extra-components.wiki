@@ -91,7 +91,7 @@ An object detailing a file's transfer progress with the following properties:
 | onFileAdded | fileAdded:[uploadFile](#uploadfile-type) | | Fired when a file has been added to the list of files |
 | onBeforeFileAdded | fileToAdd:[uploadFile](#uploadfile-type), <br/>files:[uploadFile[]](#uploadfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
 | onFileRemoved | fileRemoved:[uploadFile](#uploadfile-type) | | Fired when a file is removed from the list of files to upload |
-| onUploadComplete | successfulFiles:[uploadFile[]](#uploadfile-type),<br>sfailedFiles:[uploadFile[]](#uploadfile-type) | | Fired when the upload of all files is complete |
+| onUploadComplete | successfulFiles:[uploadFile[]](#uploadfile-type),<br>failedFiles:[uploadFile[]](#uploadfile-type) | | Fired when the upload of all files is complete |
 | onModalOpened | | | Fired when the modal is opened |
 | onModalClosed | | | Fired when the modal is closed |
 | onRestrictionFailed | file:[uploadFile](#uploadfile-type), <br/>error:String | | Fired when a file violates certain [restrictions](#uploadRestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
