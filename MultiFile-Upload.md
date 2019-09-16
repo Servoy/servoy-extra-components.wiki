@@ -20,7 +20,7 @@ The component offers these properties to control its behaviour:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | inline | Boolean | null| When `false`, the component does not show on the form, but in a modal that is shown when openModal() is called |
 | autoProceed| Boolean | false | By default the component will wait for an upload button to be pressed in the UI, or the upload() method to be called, before starting an upload. Setting this to autoProceed: `true` will start uploading automatically after the first file is selected. |
-| allowMultipleUploads | Boolean| true | Whether to allow multiple upload batches. This means multiple calls to .upload(), or a user adding more files after already uploading some. An upload batch is made up of the files that were added since the previous .upload() call. <br><br>With this option set to `true`, users can upload some files, and then add more files and upload those as well. A model use case for this is uploading images to a gallery or adding attachments to an email. <br><br>With this option set to `false`, users can upload some files, and you can listen for the ‘complete’ event to continue to the next step in your app’s upload flow. A typical use case for this is uploading a new profile picture. |
+| allowMultipleUploads | Boolean| true | Whether to allow multiple upload batches. This means multiple calls to .upload(), or a user adding more files after already uploading some. An upload batch is made up of the files that were added since the previous .upload() call. <br><br>With this option set to `true`, users can upload some files, and then add more files and upload those as well. A model use case for this is uploading images to a gallery or adding attachments to an email. <br><br>With this option set to `false`, users can upload some files, and you can listen for the `onUploadComplete` event to continue to the next step in your app’s upload flow. A typical use case for this is uploading a new profile picture. |
 | restrictions | [uploadRestriction[]](#uploadrestriction-type) | null| Optionally, provide rules and conditions to limit the type and/or number of files that can be selected. |
 | language | String | English | One of the language packs shipped (currently English, Spanish, German, French, Durch and Italian)<br><br>If you need to provide your own translations, use the locale property. |
 | hideUploadButton | Boolean | false | Hide the upload button. Use this if you are providing a custom upload button somewhere, and using the upload() API. |
@@ -88,14 +88,13 @@ An object detailing a file's transfer progress with the following properties:
 | Event | Params | Return       | Description
 | :--------- |:-------------------| :-----------------:| :-------------------------------------------------------------------|
 | onFileUploaded | FileUploadData |  | Fired when a file is uploaded<br>Note: currently, this method receives a Java object with the methods `getName()`, `getBytes()`, `getContentType()` and `lastModified()`. Servoy will probably provide a JSUploadFile object that would make this nicer |
-| onFileAdded | fileAdded:[uploadFile](#uploadfile-type), <br/>collapsibleIndex:Number | | Fired when a collapsible is collapsed (content is hidden) |
+| onFileAdded | fileAdded:[uploadFile](#uploadfile-type) | | Fired when a file has been added to the list of files |
 | onBeforeFileAdded | fileToAdd:[uploadFile](#uploadfile-type), <br/>files:[uploadFile[]](#uploadfile-type) | Boolean | Fired when a file is added to the list of files to upload. When `false` is returned, the file will not be added |
 | onFileRemoved | fileRemoved:[uploadFile](#uploadfile-type) | | Fired when a file is removed from the list of files to upload |
 | onUploadComplete | successfulFiles:[uploadFile[]](#uploadfile-type),<br>sfailedFiles:[uploadFile[]](#uploadfile-type) | | Fired when the upload of all files is complete |
 | onModalOpened | | | Fired when the modal is opened |
 | onModalClosed | | | Fired when the modal is closed |
 | onRestrictionFailed | file:[uploadFile](#uploadfile-type), <br/>error:String | | Fired when a file violates certain [restrictions](#uploadRestriction-type) when added. This event is just providing another choice for those who want to customize the behavior of file upload restrictions. |
-| onDataChangeMethodID | oldValue:Object, <br/>newValue:Object, <br/>event:JSEvent | | Fired when the upload goes directly to a dataprovider and that dataprovider has changed (because a different file has been uploaded) |
 
 # MultiFile Upload API
 
