@@ -110,7 +110,7 @@ An object detailing a file's transfer progress with the following properties:
 | retryAll | | | Retry all uploads (after an error, for example). |
 | cancelAll | fileID:String | | Cancel all uploads, reset progress and remove all files. |
 | retryUpload | fileID:String | | Retry an upload (after an error, for example). |
-| info | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Sets a message in state, with optional details. The types supported are info, warning, success or error. |
+| info | message:String\|{message:String,details:String},<br>type:String<br>duration:Integer | | Sets a message in state, with optional details. The types supported are info, warning, success or error. |
 | getFiles | | [uploadFile[]](#uploadfile-type) | Get an array of all file objects in the component. |
 | getFile | fileID:String | [uploadFile](#uploadfile-type) | Get a specific file object by its ID. |
 | removeFile | fileID:String | | Remove a file from the component. |
