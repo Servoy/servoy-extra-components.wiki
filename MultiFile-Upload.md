@@ -102,15 +102,15 @@ An object detailing a file's transfer progress with the following properties:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| [reset] | | | Stop all uploads in progress and clear file selection, set progress to 0. Basically, return things to the way they were before any user input. |
-| [initialize] | | | Re-initializes the component. |
-| [openModal] | | | Shows the modal window (only if `inline` property is set to false). |
-| [closeModal] | | | Hides the modal window. |
-| [upload] | | | Start uploading selected files. |
-| [retryAll] | | | Retry all uploads (after an error, for example). |
-| [cancelAll] | fileID:String | | Cancel all uploads, reset progress and remove all files. |
-| [retryUpload] | fileID:String | | Retry an upload (after an error, for example). |
-| [info] | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Sets a message in state, with optional details. The types supported are info, warning, success or error. |
-| [getFiles] | | [uploadFile[]](#uploadfile-type) | Get an array of all file objects in the component. |
-| [getFile] | fileID:String | [uploadFile](#uploadfile-type) | Get a specific file object by its ID. |
-| [removeFile] | fileID:String | | Remove a file from the component. |
+| reset | | | Stop all uploads in progress and clear file selection, set progress to 0. Basically, return things to the way they were before any user input. |
+| initialize | | | Re-initializes the component. |
+| openModal | | | Shows the modal window (only if `inline` property is set to false). |
+| closeModal | | | Hides the modal window. |
+| upload | | | Start uploading selected files. |
+| retryAll | | | Retry all uploads (after an error, for example). |
+| cancelAll | fileID:String | | Cancel all uploads, reset progress and remove all files. |
+| retryUpload | fileID:String | | Retry an upload (after an error, for example). |
+| info | message:String|{message:String,details:String},<br>type:String<br>duration:Integer | | Sets a message in state, with optional details. The types supported are info, warning, success or error. |
+| getFiles | | [uploadFile[]](#uploadfile-type) | Get an array of all file objects in the component. |
+| getFile | fileID:String | [uploadFile](#uploadfile-type) | Get a specific file object by its ID. |
+| removeFile | fileID:String | | Remove a file from the component. |
