@@ -13,6 +13,7 @@ The MultiFile Upload component is a slick and powerful file uploader. It allows 
   * [progress type](#progress-type)
 * [MultiFile Upload events](#multifile-upload-events)
 * [MultiFile Upload API](#multifile-upload-api)
+* [MultiFile Localization](#multifile-localization)
 
 # MultiFile Upload properties
 
@@ -24,7 +25,8 @@ The component offers these properties to control its behaviour:
 | autoProceed| Boolean | false | By default the component will wait for an upload button to be pressed in the UI, or the upload() method to be called, before starting an upload. Setting this to autoProceed: `true` will start uploading automatically after the first file is selected. |
 | allowMultipleUploads | Boolean| true | Whether to allow multiple upload batches. This means multiple calls to .upload(), or a user adding more files after already uploading some. An upload batch is made up of the files that were added since the previous .upload() call. <br><br>With this option set to `true`, users can upload some files, and then add more files and upload those as well. A model use case for this is uploading images to a gallery or adding attachments to an email. <br><br>With this option set to `false`, users can upload some files, and you can listen for the `onUploadComplete` event to continue to the next step in your app’s upload flow. A typical use case for this is uploading a new profile picture. |
 | restrictions | [uploadRestriction[]](#uploadrestriction-type) | null| Optionally, provide rules and conditions to limit the type and/or number of files that can be selected. |
-| language | String | English | One of the language packs shipped (currently English, Spanish, German, French, Durch and Italian)<br><br>If you need to provide your own translations, use the locale property. |
+| language | String | English | One of the language packs shipped (currently English, Spanish, German, French, Dutch, Italian, Chinese, Czech, Danish, Finnish, Greek, Hungarian, Japanese, Persian, Russian, Swedish, Turkish)<br><br>If you need to provide your own translations, use the localeStrings property. |
+| localeStrings | Map | | Any number of key/value pairs to translate single strings in the component, overriding the ones provided by the language pack selected. |
 | hideUploadButton | Boolean | false | Hide the upload button. Use this if you are providing a custom upload button somewhere, and using the upload() API. |
 | note | String | null | Optionally, specify a string of text that explains something about the upload for the user. This is a place to explain any restrictions that are put in place. For example: 'Images and video only, 2–3 files, up to 1 MB'. |
 | metaFields | [metaField[]](#meta-field-type) | null | An array of UI field objects that will be shown when a user clicks the “edit” button on that file. Configuring this enables the “edit” button on file cards. Each object requires:<br><br><ul><li>id, the name of the meta field. Note: this will also be used in CSS/HTML as part of the id attribute, so it’s better to avoid using characters like periods, semicolons, etc.</li><li>name, the label shown in the interface.</li><li>placeholder, the text shown when no value is set in the field.</li></ul><br><br>Note: these fields are currently not available in the onFileUploaded handler and can only be retrieved in the onUploadComplete handler or when the files are fetched via getFiles() or getFile() |
@@ -114,3 +116,143 @@ An object detailing a file's transfer progress with the following properties:
 | getFiles | | [uploadFile[]](#uploadfile-type) | Get an array of all file objects in the component. |
 | getFile | fileID:String | [uploadFile](#uploadfile-type) | Get a specific file object by its ID. |
 | removeFile | fileID:String | | Remove a file from the component. |
+
+# MultiFile Localization
+
+To localize the component, use the `language` property to choose among any of the shipped languages. If you want to translate single strings differently or provide a full own translation, you can use the localeStrings property to provide those translations.
+
+Below you find all keys and their English translation for reference. Please note that some keys are nested in a complex object, such as
+
+`filesUploadedOfTotal: {  `  
+`    '0': '%{complete} of %{smart_count} file uploaded',  `  
+`    '1': '%{complete} of %{smart_count} files uploaded',  `  
+`    '2': '%{complete} of %{smart_count} files uploaded'   `  
+`} `
+
+For this to work properly, you have to provide the property of the nested object directly with the key, separated with a dot as in
+
+`filesUploadedOfTotal.0 = '%{complete} of %{smart_count} file uploaded'`  
+`filesUploadedOfTotal.1 = '%{complete} of %{smart_count} files uploaded'`  
+`filesUploadedOfTotal.2 = '%{complete} of %{smart_count} files uploaded'`
+
+## Localization keys
+
+Here is a list of all keys and their English translation defaults:
+
+| Key | English (default) translation
+| :--------- | :-------------------------------------------------------------------|
+|addMore | 'Add more'
+|addMoreFiles | 'Add more files'
+|addingMoreFiles | 'Adding more files'
+|allowAccessDescription | 'In order to take pictures or record video with your camera, please allow camera access for this site.'
+|allowAccessTitle | 'Please allow access to your camera'
+|authenticateWith | 'Connect to %{pluginName}'
+|authenticateWithTitle | 'Please authenticate with %{pluginName} to select files'
+|back | 'Back'
+|browse | 'browse'
+|cancel | 'Cancel'
+|cancelUpload | 'Cancel upload'
+|chooseFiles | 'Choose files'
+|closeModal | 'Close Modal'
+|companionAuthError | 'Authorization required'
+|companionError | 'Connection with Companion failed'
+|companionUnauthorizeHint | 'To unauthorize to your %{provider} account, please go to %{url}'
+|complete | 'Complete'
+|connectedToInternet | 'Connected to the Internet'
+|copyLink | 'Copy link'
+|copyLinkToClipboardFallback | 'Copy the URL below'
+|copyLinkToClipboardSuccess | 'Link copied to clipboard'
+|creatingAssembly | 'Preparing upload...'
+|creatingAssemblyFailed | 'Transloadit | Could not create Assembly'
+|dashboardTitle | 'File Uploader'
+|dashboardWindowTitle | 'File Uploader Window (Press escape to close)'
+|dataUploadedOfTotal | '%{complete} of %{total}'
+|done | 'Done'
+|dropHereOr | 'Drop files here or %{browse}'
+|dropHint | 'Drop your files here'
+|dropPaste | 'Drop files here, paste or %{browse}'
+|dropPasteImport | 'Drop files here, paste, %{browse} or import from'
+|edit | 'Edit'
+|editFile | 'Edit file'
+|editing | 'Editing %{file}'
+|emptyFolderAdded | 'No files were added from empty folder'
+|encoding | 'Encoding...'
+|enterCorrectUrl | 'Incorrect URL | Please make sure you are entering a direct link to a file'
+|enterUrlToImport | 'Enter URL to import a file'
+|exceedsSize | 'This file exceeds maximum allowed size of'
+|failedToFetch | 'Companion failed to fetch this URL, please make sure it’s correct'
+|failedToUpload | 'Failed to upload %{file}'
+|fileSource | 'File source | %{name}'
+|filesUploadedOfTotal.0 | '%{complete} of %{smart_count} file uploaded'
+|filesUploadedOfTotal.1 | '%{complete} of %{smart_count} files uploaded'
+|filesUploadedOfTotal.2 | '%{complete} of %{smart_count} files uploaded'
+|filter | 'Filter'
+|finishEditingFile | 'Finish editing file'
+|folderAdded.0 | 'Added %{smart_count} file from %{folder}'
+|folderAdded.1 | 'Added %{smart_count} files from %{folder}'
+|folderAdded.2 | 'Added %{smart_count} files from %{folder}'
+|generatingThumbnails | 'Generating thumbnails...'
+|import | 'Import'
+|importFrom | 'Import from %{name}'
+|link | 'Link'
+|loading | 'Loading...'
+|logOut | 'Log out'
+|myDevice | 'My Device'
+|noFilesFound | 'You have no files or folders here'
+|noInternetConnection | 'No Internet connection'
+|openFolderNamed | 'Open folder %{name}'
+|pause | 'Pause'
+|pauseUpload | 'Pause upload'
+|paused | 'Paused'
+|poweredBy | 'Powered by'
+|preparingUpload | 'Preparing upload...'
+|processingXFiles.0 | 'Processing %{smart_count} file'
+|processingXFiles.1 | 'Processing %{smart_count} files'
+|processingXFiles.2 | 'Processing %{smart_count} files'
+|removeFile | 'Remove file'
+|resetFilter | 'Reset filter'
+|resume | 'Resume'
+|resumeUpload | 'Resume upload'
+|retry | 'Retry'
+|retryUpload | 'Retry upload'
+|saveChanges | 'Save changes'
+|selectAllFilesFromFolderNamed | 'Select all files from folder %{name}'
+|selectFileNamed | 'Select file %{name}'
+|selectX.0 | 'Select %{smart_count}'
+|selectX.1 | 'Select %{smart_count}'
+|selectX.2 | 'Select %{smart_count}'
+|smile | 'Smile!'
+|startRecording | 'Begin video recording'
+|stopRecording | 'Stop video recording'
+|takePicture | 'Take a picture'
+|timedOut | 'Upload stalled for %{seconds} seconds, aborting.'
+|unselectAllFilesFromFolderNamed | 'Unselect all files from folder %{name}'
+|unselectFileNamed | 'Unselect file %{name}'
+|upload | 'Upload'
+|uploadComplete | 'Upload complete'
+|uploadFailed | 'Upload failed'
+|uploadPaused | 'Upload paused'
+|uploadXFiles.0 | 'Upload %{smart_count} file'
+|uploadXFiles.1 | 'Upload %{smart_count} files'
+|uploadXFiles.2 | 'Upload %{smart_count} files'
+|uploadXNewFiles.0 | 'Upload +%{smart_count} file'
+|uploadXNewFiles.1 | 'Upload +%{smart_count} files'
+|uploadXNewFiles.2 | 'Upload +%{smart_count} files'
+|uploading | 'Uploading'
+|uploadingXFiles.0 | 'Uploading %{smart_count} file'
+|uploadingXFiles.1 | 'Uploading %{smart_count} files'
+|uploadingXFiles.2 | 'Uploading %{smart_count} files'
+|xFilesSelected.0 | '%{smart_count} file selected'
+|xFilesSelected.1 | '%{smart_count} files selected'
+|xFilesSelected.2 | '%{smart_count} files selected'
+|xMoreFilesAdded.0 | '%{smart_count} more file added'
+|xMoreFilesAdded.1 | '%{smart_count} more files added'
+|xMoreFilesAdded.2 | '%{smart_count} more files added'
+|xTimeLeft | '%{time} left'
+|youCanOnlyUploadFileTypes | 'You can only upload | %{types}'
+|youCanOnlyUploadX.0 | 'You can only upload %{smart_count} file'
+|youCanOnlyUploadX.1 | 'You can only upload %{smart_count} files'
+|youCanOnlyUploadX.2 | 'You can only upload %{smart_count} files'
+|youHaveToAtLeastSelectX.0 | 'You have to select at least %{smart_count} file'
+|youHaveToAtLeastSelectX.1 | 'You have to select at least %{smart_count} files'
+|youHaveToAtLeastSelectX.2 | 'You have to select at least %{smart_count} files'
