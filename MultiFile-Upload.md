@@ -5,6 +5,7 @@ The MultiFile Upload component is a slick and powerful file uploader. It allows 
 ![MultiFile Upload demo](https://github.com/transloadit/uppy/blob/master/assets/uppy-demo.gif)
 
 ## Table of contents
+* [Getting started](#getting-started)
 * [MultiFile Upload properties](#multifile-upload-properties)
 * [Custom types](#custom-types)
   * [uploadRestriction type](#uploadrestriction-type)
@@ -14,6 +15,12 @@ The MultiFile Upload component is a slick and powerful file uploader. It allows 
 * [MultiFile Upload events](#multifile-upload-events)
 * [MultiFile Upload API](#multifile-upload-api)
 * [MultiFile Localization](#multifile-localization)
+
+# Getting started
+
+To get started with the MultiFile Upload component, drag the component on a form and attach a method to the [onFileUploaded](#multifile-upload-events) event. Whenever a file is completely uploaded to the server, this method is fired and receives a [JSUpload](https://wiki.servoy.com/display/DOCS/JSUpload) object as argument. From that you can get the bytes of the file uploaded, its name, content type etc.
+
+The component can either be shown as a "drop zone" on the form or as a modal dialog. This is controlled via the [inline property](#multifile-upload-properties). When `true`, the component will render a UI on the form, when `false`, nothing will be rendered on the form and the component needs to be opened as a modal via the [openModal()](#multifile-upload-api) API call.
 
 # MultiFile Upload properties
 
