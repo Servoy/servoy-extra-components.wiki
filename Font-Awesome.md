@@ -1,5 +1,7 @@
 Used to show a font awesome icon.
 
+If you want to use this component, you need to add the **Font Awesome service** from the Servoy Package Manager.
+
 # FontAwesome properties
 
 The component has the following properties:
