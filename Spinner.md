@@ -1,1 +1,3 @@
-Spinner component
+# Spinner component
+
+TBD
