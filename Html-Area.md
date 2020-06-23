@@ -1,0 +1,1 @@
+Html Area component
