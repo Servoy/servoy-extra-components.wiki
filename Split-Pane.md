@@ -1,1 +1,3 @@
-Split Pane component
+# Split Pane component
+
+TBD
