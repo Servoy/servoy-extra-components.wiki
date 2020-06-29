@@ -12,6 +12,8 @@ The component has one property, API should be used for everything else:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | jsDataSet | dataset | null | Dataset that is the model of the tree. Each row in dataset represents a node in the tree. Dataset should have 4 columns: node id, parent node id (null in case of top nodes or another valid id), node text and icon media url |
 
+Instead of 'icon' it is possible to use 'fa-icon', in this case the values in the column should be FontAwesome classes, ex: 'fa fa-users' 
+
 # Tree example
 
 <pre>
