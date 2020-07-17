@@ -107,6 +107,7 @@ As for now there is no support for horizontal scrolling, you need to set the min
 | sortdownClass | styleclass | "table-servoyextra-sort-down" | CSS class for descending sort of a column |
 | sortDirection | string | null | 'up' or 'down' value indicating current sort direction |
 | performanceSettings | settings | null | See above for full explanation |
+| keyCodeSettings | keyCodeSettings | null | See below for full explanation |
 
 ## 5. Column custom type
 
@@ -147,3 +148,21 @@ As for now there is no support for horizontal scrolling, you need to set the min
 
 Adding a table in a flex-content layout and setting the table responsiveHeight property to 0, let the table grow up to 100% height of parent element. 
 Used with other containers than flex-content layout in order to grow the table to 100% height, the parent element must have a fixed size.
+
+## 8. Key Code Settings
+On key press of any below keyboard codes we can activate different actions on the table.  
+Also allows us to enable or disable this option per key.
+
+pageUp : Move down to last visible item in view
+
+pageDown : Move up to first visible item in view
+
+arrowUp : Move up one record in table
+
+arrowDown : Move down one record in table
+
+home : Move to the first record in the table
+
+end : Move to the last record in the table
+
+enter : Fire the onCellClick event
