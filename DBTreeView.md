@@ -62,7 +62,7 @@ The component has only one public property, component should be handled via API:
 | setMethodToCallOnDoubleClick | datasource: string , callbackfunction: function, param: string | | Set callback info for a datasource foundset doubleclick event. |
 | setSelectionPath | pk:object[] | | Sets selected node in the tree. The path is given by an array of foundset primary keys, one pk for each level of the tree |
 | getSelectionPath |  | object[] | Gets selected node in the tree. The path is given by an array of foundset primary keys, one pk for each level of the tree |
-| setInitialCheckBoxValues | datasource: string, initialCheckboxValues: object[] | | Set intial checked checkboxes for a datasource foundset when no checkboxdataprovider is used  |
-| setHasCheckBoxValue | datasource: string, hasCheckboxValue: object[] | | Set the nodes that should have checkbox for a datasource when no hascheckboxdataprovider is used  |
-| updateCheckBoxValues | datasource: string, pks: object[], state:boolean | | Update checkbox state for nodes  |
-| getCheckBoxValues | datasource: string | object[] | Returns array of pk of nodes that are checked for the datasource  |
+| setInitialCheckBoxValues | datasource: string, initialCheckboxValuesPks: string[] | | Set intial checked checkboxes for a datasource foundset when no checkboxdataprovider is used  |
+| setHasCheckBoxValue | datasource: string, hasCheckboxValuePks: string[] | | Set the nodes that should have checkbox for a datasource when no hascheckboxdataprovider is used  |
+| updateCheckBoxValues | datasource: string, pks: string[], state:boolean | | Update checkbox state for nodes  |
+| getCheckBoxValues | datasource: string | string[] | Returns array of pk of nodes that are checked for the datasource  |
