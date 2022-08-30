@@ -103,7 +103,7 @@ Card is a component specific javascript type with the following properties:
 | [setCollapsibles](#setCollapsibles) | collapsibles:[collapsible[]](#collapsible-type) | | Sets all the collapsible of this component at once |
 | [toggle](#toggle) | [index:Number] | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 | [show](#show) | [index:Number] | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
-| [hide](#hide) | [index:Number] | boolean | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [hide](#hide) | [index:Number] | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 | [removeCollapsibleById](#removeCollapsibleById) | [collapsibleId:String] | boolean | Removes the collapsible at the given collapsibleId |
 | [removeCollapsibleAt](#removeCollapsibleAt) | [collapsibleIndex:Number] | boolean | Removes the collapsible at the given collapsibleIndex or the first (and maybe only one) if no collapsibleIndex is given |
 | [removeAllCollapsibles](#removeAllCollapsibles) | | boolean | Removes all the collapsibles |
