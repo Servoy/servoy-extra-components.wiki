@@ -103,7 +103,10 @@ Card is a component specific javascript type with the following properties:
 | [setCollapsibles](#setCollapsibles) | collapsibles:[collapsible[]](#collapsible-type) | | Sets all the collapsible of this component at once |
 | [toggle](#toggle) | [index:Number] | | Toggles the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
 | [show](#show) | [index:Number] | | Shows (expands) the collapsible at the given index or the first (and maybe only one) if no index is given |
-| [hide](#hide) | [index:Number] | | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [hide](#hide) | [index:Number] | boolean | Hides the state of the collapsible at the given index or the first (and maybe only one) if no index is given |
+| [removeCollapsibleById](#removeCollapsibleById) | [collapsibleId:String] | boolean | Removes the collapsible at the given collapsibleId |
+| [removeCollapsibleAt](#removeCollapsibleAt) | [collapsibleIndex:Number] | boolean | Removes the collapsible at the given collapsibleIndex or the first (and maybe only one) if no collapsibleIndex is given |
+| [removeAllCollapsibles](#removeAllCollapsibles) | | boolean | Removes all the collapsibles |
 
 ## createCollapsible
 
@@ -201,6 +204,38 @@ Hides the content of the collapsible at the given index or the first (and maybe 
 | Number | collapsibleIndex | The index of the collapsible to hide | Optional |
 
 **Returns** void
+
+## removeCollapsibleById
+
+Removes the collapsible at the given collapsibleId.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleId| The id of the collapsible to remove | Required |
+
+**Returns** boolean
+
+## removeCollapsibleAt
+
+Removes the collapsible at the given collapsibleIndex or the first (and maybe only one) if no collapsibleIndex is given. The collapsible array is 0 based.
+
+**Params**
+
+| Type   | Name  | Description           | Required |
+| :----- |:------| :--------------------| :---------- |
+| Number | collapsibleIndex | The index of the collapsible to remove | Optional |
+
+**Returns** boolean
+
+## removeAllCollapsibles
+
+Removes all the collapsibles.
+
+**Params** none
+
+**Returns** boolean
 
 # Custom styling
 
