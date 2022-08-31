@@ -207,7 +207,7 @@ Hides the content of the collapsible at the given index or the first (and maybe 
 
 ## removeCollapsibleById
 
-Removes the collapsible at the given collapsibleId.
+Removes the collapsible with the given ID. If the collapsible was showing a form, it will hide that form as well.
 
 **Params**
 
@@ -215,27 +215,28 @@ Removes the collapsible at the given collapsibleId.
 | :----- |:------| :--------------------| :---------- |
 | Number | collapsibleId| The id of the collapsible to remove | Required |
 
-**Returns** boolean
+**Returns** boolean; true if the collapsible with the given id was removed; false if collapsibleId is not given, not found or if the form shown by this collapsible denied hide.
 
 ## removeCollapsibleAt
 
-Removes the collapsible at the given collapsibleIndex or the first (and maybe only one) if no collapsibleIndex is given. The collapsible array is 0 based.
+Remove the collapsible with the given index (the index is 0 based) or the first collapsible if no collapsibleIndex is given. If the collapsible was showing a form, it will hide that form as well.
 
 **Params**
 
 | Type   | Name  | Description           | Required |
 | :----- |:------| :--------------------| :---------- |
-| Number | collapsibleIndex | The index of the collapsible to remove | Optional |
+| Number | collapsibleIndex | The index of the collapsible to remove; if not given, the first collapsible is used | Optional |
 
-**Returns** boolean
+**Returns** boolean; true if the collapsible at the give index (or 0 if not given) was removed; false if collapsibleIndex is out of bounds or if the form shown by this collapsible denied hide.
 
 ## removeAllCollapsibles
 
-Removes all the collapsibles.
+Removes all collapsibles. It will also hide the forms that are showing on any of the collpsibles.
+If one of the collapsibles has a form showing that denies hide, the removeAllCollapsibles operation will stop and return false. In this case, all collapsibles that had forms and were hidden so far will still be in the collapsible array but they will be 'collapsed'.
 
 **Params** none
 
-**Returns** boolean
+**Returns** boolean; true if all collapsibles were removed successfully; false if one of the collapsibles had a form which denied hide.
 
 # Custom styling
 
