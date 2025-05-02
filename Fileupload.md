@@ -23,7 +23,7 @@ The component has the following properties:
 | uploadSuccessText | tagstring | "Successfully uploaded" | File uploaded successfully message |
 | uploadCancelText | tagstring |  "Upload canceled" | File upload cancel message |
 | uploadNotSupportedText | tagstring |  "File Drag/Drop is not supported for this browser" | Drag and drop not supported |
-| resultDisplayTimeout | int |  2000 | Time in milliseconds while upload result will be displayed. After timeout component will revert to initial display |
+| resultDisplayTimeout | int |  2000 | The result of an upload will be displayed for this amount of time (in milliseconds) before being cleared. After the timeout expires, the upload component will revert to it's initial display state. If set to -1, it will not automatically clear the upload result. |
 | visible| visible| true | When false component is not visible |
 
 # File upload events
